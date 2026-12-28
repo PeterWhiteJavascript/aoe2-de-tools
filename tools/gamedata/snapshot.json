@@ -506,7 +506,7 @@
     }
   },
   "meta": {
-    "buildId": 25464371,
+    "buildId": 26249352,
     "civCount": 56,
     "datVersion": "VER 8.9"
   },
@@ -19145,7 +19145,7 @@
       "accuracy": 1,
       "ageReq": 1,
       "armours": [[1, 0], [3, 2], [4, 0], [31, 0]],
-      "attacks": [[4, 3], [8, 1], [15, 0], [20, 2], [21, 0], [29, 3], [30, 1]],
+      "attacks": [[4, 3], [8, 2], [15, 0], [20, 2], [21, 0], [29, 3], [30, 2]],
       "blastRadius": 0,
       "civs": ["Incas", "Mapuche", "Muisca", "Tupi"],
       "class": 6,
@@ -19500,7 +19500,7 @@
       "range": 4,
       "rateOfFire": 2,
       "resourceCapacity": 25,
-      "speed": 1.5,
+      "speed": 1.45,
       "trainLocations": [
         {
           "location": 87,
@@ -20174,7 +20174,7 @@
     "2708": {
       "accuracy": 1,
       "ageReq": 3,
-      "armours": [[3, 1], [4, 2], [8, 0], [19, 0], [31, 0], [36, 0]],
+      "armours": [[3, 1], [4, 2], [8, 0], [19, 0], [31, 0]],
       "attacks": [[1, 3], [4, 9], [15, 0], [20, 0], [21, 0], [38, 0], [39, -3]],
       "blastRadius": 0,
       "civs": ["Varangians"],
@@ -20210,7 +20210,7 @@
     "2709": {
       "accuracy": 1,
       "ageReq": 4,
-      "armours": [[3, 1], [4, 2], [8, 0], [19, 0], [31, 0], [36, 0]],
+      "armours": [[3, 1], [4, 2], [8, 0], [19, 0], [31, 0]],
       "attacks": [[1, 4], [4, 10], [15, 0], [20, 0], [21, 0], [38, 0], [39, -3]],
       "blastRadius": 0,
       "civs": ["Varangians"],
@@ -24827,12 +24827,12 @@
       "civs": ["Bengalis", "Dravidians", "Gurjaras"],
       "class": 36,
       "cost": {
-        "food": 60,
+        "food": 70,
         "gold": 80
       },
       "enabledBy": [480],
       "garrison": 0,
-      "hp": 230,
+      "hp": 220,
       "icon": 393,
       "internalName": "ELEAR",
       "lineOfSight": 7,
@@ -24863,11 +24863,11 @@
       "civs": ["Bengalis", "Dravidians", "Gurjaras"],
       "class": 36,
       "cost": {
-        "food": 60,
+        "food": 70,
         "gold": 80
       },
       "garrison": 0,
-      "hp": 280,
+      "hp": 270,
       "icon": 93,
       "internalName": "UELEA",
       "lineOfSight": 7,

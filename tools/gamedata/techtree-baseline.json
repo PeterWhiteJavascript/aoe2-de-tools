@@ -1,0 +1,6924 @@
+{
+  "buildId": 26249352,
+  "civs": {
+    "Armenians": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Aztecs": {
+      "teamBonus": [[6, 191, 0, -1, 1.33]],
+      "techTreeBonus": [[4, -1, 4, 14, 3], [5, -1, 0, 101, 0.8696], [5, -1, 55, 101, 0.8696], [5, -1, 22, 101, 0.8696], [5, -1, 35, 101, 0.8696], [5, -1, 6, 101, 0.8696], [5, -1, 54, 101, 0.8696], [5, -1, 13, 101, 0.8696], [5, -1, 51, 101, 0.8696], [5, -1, 36, 101, 0.8696], [5, -1, 12, 101, 0.8696]]
+    },
+    "Bengalis": {
+      "teamBonus": [[1, 251, -1, -1, 10]],
+      "techTreeBonus": []
+    },
+    "Berbers": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Bohemians": {
+      "teamBonus": [[5, 84, -1, 13, 1.8], [5, 116, -1, 13, 1.8], [5, 137, -1, 13, 1.8]],
+      "techTreeBonus": []
+    },
+    "Britons": {
+      "teamBonus": [[5, 87, -1, 13, 1.1], [5, 10, -1, 13, 1.1], [5, 14, -1, 13, 1.1]],
+      "techTreeBonus": []
+    },
+    "Bulgarians": {
+      "teamBonus": [[5, 18, -1, 13, 1.8], [5, 19, -1, 13, 1.8], [5, 103, -1, 13, 1.8], [5, 105, -1, 13, 1.8]],
+      "techTreeBonus": []
+    },
+    "Burgundians": {
+      "teamBonus": [[1, 225, -1, -1, 20]],
+      "techTreeBonus": []
+    },
+    "Burmese": {
+      "teamBonus": [[1, 210, 0, -1, 42]],
+      "techTreeBonus": []
+    },
+    "Byzantines": {
+      "teamBonus": [[1, 89, 0, -1, 2]],
+      "techTreeBonus": []
+    },
+    "Celts": {
+      "teamBonus": [[5, 49, -1, 13, 1.2], [5, 150, -1, 13, 1.2]],
+      "techTreeBonus": []
+    },
+    "Chinese": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Cumans": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Danes": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Dravidians": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Ethiopians": {
+      "teamBonus": [[0, 598, -1, 106, 0]],
+      "techTreeBonus": []
+    },
+    "Franks": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Georgians": {
+      "teamBonus": [[6, 271, 1, -1, 0.75]],
+      "techTreeBonus": []
+    },
+    "Goths": {
+      "teamBonus": [[5, 12, -1, 13, 1.2], [5, 498, -1, 13, 1.2], [5, 132, -1, 13, 1.2], [5, 20, -1, 13, 1.2]],
+      "techTreeBonus": []
+    },
+    "Gurjaras": {
+      "teamBonus": [[5, 1755, -1, 101, 0.8], [5, 329, -1, 101, 0.8], [5, 330, -1, 101, 0.8], [5, 207, -1, 101, 0.8], [5, 282, -1, 101, 0.8], [5, 556, -1, 101, 0.8], [5, 1007, -1, 101, 0.8], [5, 1009, -1, 101, 0.8], [5, 1263, -1, 101, 0.8], [5, 239, -1, 101, 0.8], [5, 558, -1, 101, 0.8], [5, 873, -1, 101, 0.8], [5, 875, -1, 101, 0.8], [5, 1120, -1, 101, 0.8], [5, 1122, -1, 101, 0.8], [5, 1132, -1, 101, 0.8], [5, 1134, -1, 101, 0.8], [5, 1744, -1, 101, 0.8], [5, 1746, -1, 101, 0.8], [5, 1923, -1, 101, 0.8]],
+      "techTreeBonus": []
+    },
+    "Hindustanis": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Huns": {
+      "teamBonus": [[5, 101, -1, 13, 1.2], [5, 86, -1, 13, 1.2], [5, 153, -1, 13, 1.2]],
+      "techTreeBonus": [[1, 4, 1, -1, 2000]]
+    },
+    "Incas": {
+      "teamBonus": [[1, 234, 0, -1, 1], [1, 33, 0, -1, 1]],
+      "techTreeBonus": []
+    },
+    "Italians": {
+      "teamBonus": [],
+      "techTreeBonus": [[5, 13, -1, 104, 0.85]]
+    },
+    "Japanese": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Jurchens": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Khitans": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Khmer": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Koreans": {
+      "teamBonus": [],
+      "techTreeBonus": [[5, 220, -1, 13, 1.2], [5, 124, -1, 13, 1.2]]
+    },
+    "Lithuanians": {
+      "teamBonus": [[5, 30, -1, 13, 1.2], [5, 31, -1, 13, 1.2], [5, 32, -1, 13, 1.2], [5, 104, -1, 13, 1.2], [5, 1806, -1, 13, 1.2]],
+      "techTreeBonus": []
+    },
+    "Magyars": {
+      "teamBonus": [[5, -1, 36, 101, 0.8]],
+      "techTreeBonus": []
+    },
+    "Malay": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Malians": {
+      "teamBonus": [[5, 209, -1, 13, 1.8], [5, 210, -1, 13, 1.8]],
+      "techTreeBonus": []
+    },
+    "Mapuche": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Mayans": {
+      "teamBonus": [[5, -1, 27, 100, 0.5], [5, -1, 39, 100, 0.5]],
+      "techTreeBonus": [[5, 4, -1, 100, 0.9], [5, 24, -1, 100, 0.9], [5, 492, -1, 100, 0.9], [5, 763, -1, 100, 0.9], [5, 765, -1, 100, 0.9], [6, 47, 0, -1, 1.15], [6, 190, 0, -1, 1.15], [6, 79, 0, -1, 1.15], [6, 189, 0, -1, 1.15], [5, 214, -1, 13, 0.81], [5, 57, -1, 13, 0.87], [5, 354, -1, 13, 0.87], [5, 581, -1, 13, 0.87], [5, 216, -1, 13, 0.87], [5, 218, -1, 13, 0.87], [5, 220, -1, 13, 0.87], [5, 590, -1, 13, 0.87], [5, 259, -1, 13, 0.81], [5, 56, -1, 13, 0.87], [5, 120, -1, 13, 0.87], [5, 579, -1, 13, 0.87], [5, 122, -1, 13, 0.87], [5, 123, -1, 13, 0.87], [5, 124, -1, 13, 0.87], [5, 592, -1, 13, 0.87], [6, 216, 0, -1, 1.15], [6, 219, 0, -1, 1.15], [5, -1, 21, 13, 0.87], [5, 199, -1, 101, 0.87], [6, 268, 0, -1, 1.15], [5, 1891, -1, 13, 0.87], [5, 1892, -1, 13, 0.87], [5, 2333, -1, 13, 0.87], [5, 2334, -1, 13, 0.87], [5, 83, -1, 13, 0.87], [5, 293, -1, 13, 0.87], [6, 296, 0, -1, 1.15]]
+    },
+    "Mongols": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Muisca": {
+      "teamBonus": [[6, 47, 0, -1, 1.15], [5, 581, -1, 13, 0.8696], [5, 579, -1, 13, 0.8696], [5, 2171, -1, 13, 0.8696], [5, 2630, -1, 13, 0.8696]],
+      "techTreeBonus": []
+    },
+    "Persians": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Poles": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Portuguese": {
+      "teamBonus": [[1, 86, 0, -1, 0.8]],
+      "techTreeBonus": []
+    },
+    "Romans": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Saracens": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Saxons": {
+      "teamBonus": [[5, 156, -1, 13, 1.25], [5, 222, -1, 13, 1.25]],
+      "techTreeBonus": []
+    },
+    "Shu": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Sicilians": {
+      "teamBonus": [[5, 545, -1, 100, 0.5]],
+      "techTreeBonus": []
+    },
+    "Slavs": {
+      "teamBonus": [],
+      "techTreeBonus": [[5, 214, -1, 13, 1.23], [5, 259, -1, 13, 1.23], [5, 50, -1, 13, 1.15], [5, 1187, -1, 13, 1.15]]
+    },
+    "Spanish": {
+      "teamBonus": [[5, 17, -1, 13, 1.25], [5, 128, -1, 13, 1.25], [5, 204, -1, 13, 1.25], [5, 2149, -1, 13, 1.25], [6, 504, -1, -1, 0.8]],
+      "techTreeBonus": [[5, 118, -1, 13, 1.3], [5, 212, -1, 13, 1.3], [5, 621, -1, 101, 1.3], [5, 617, -1, 101, 1.3], [5, 484, -1, 101, 1.3], [5, 597, -1, 101, 1.3], [5, 276, -1, 101, 1.0833]]
+    },
+    "Tatars": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Teutons": {
+      "teamBonus": [[1, 178, 1, -1, 3], [1, 179, 1, -1, 1]],
+      "techTreeBonus": []
+    },
+    "Tupi": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Turks": {
+      "teamBonus": [[5, 5, -1, 101, 0.8], [5, 36, -1, 101, 0.8], [5, 420, -1, 101, 0.8], [5, 46, -1, 101, 0.8], [5, 691, -1, 101, 0.8], [5, 771, -1, 101, 0.8], [5, 773, -1, 101, 0.8], [5, 557, -1, 101, 0.8], [5, 1001, -1, 101, 0.8], [5, 1003, -1, 101, 0.8], [5, 831, -1, 101, 0.8], [5, 832, -1, 101, 0.8], [5, 1709, -1, 101, 0.8], [5, 1704, -1, 101, 0.8], [5, 1706, -1, 101, 0.8], [5, 1904, -1, 101, 0.8], [5, 1907, -1, 101, 0.8], [5, 1911, -1, 101, 0.8], [5, 1901, -1, 101, 0.8], [5, 1903, -1, 101, 0.8]],
+      "techTreeBonus": []
+    },
+    "Varangians": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Vietnamese": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Vikings": {
+      "teamBonus": [[5, 45, -1, 100, 0.85], [5, 133, -1, 100, 0.85], [5, 47, -1, 100, 0.85], [5, 51, -1, 100, 0.85], [5, 1189, -1, 100, 0.85]],
+      "techTreeBonus": []
+    },
+    "Wei": {
+      "teamBonus": [],
+      "techTreeBonus": []
+    },
+    "Wu": {
+      "teamBonus": [[5, 70, -1, 101, 0.5], [5, 191, -1, 101, 0.5], [5, 192, -1, 101, 0.5], [5, 463, -1, 101, 0.5], [5, 464, -1, 101, 0.5], [5, 465, -1, 101, 0.5]],
+      "techTreeBonus": []
+    }
+  },
+  "techs": {
+    "1": {
+      "cost": {},
+      "effects": [],
+      "name": "Tarkan (make avail)"
+    },
+    "10": {
+      "cost": {
+        "food": 600,
+        "gold": 650
+      },
+      "effects": [],
+      "name": "Artillery"
+    },
+    "100": {
+      "cost": {
+        "food": 175,
+        "gold": 100
+      },
+      "effects": [],
+      "name": "Crossbowman"
+    },
+    "1000": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Double Blast Furnace"
+    },
+    "1001": {
+      "cost": {},
+      "effects": [],
+      "name": "Liao Dao (make avail)"
+    },
+    "1002": {
+      "cost": {
+        "food": 800,
+        "gold": 650
+      },
+      "effects": [],
+      "name": "Elite Liao Dao"
+    },
+    "1004": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Early + Cheaper HCA"
+    },
+    "1005": {
+      "cost": {},
+      "effects": [],
+      "name": "Mounted Trebuchet (make avail)"
+    },
+    "1006": {
+      "cost": {
+        "food": 450,
+        "gold": 300
+      },
+      "effects": [],
+      "name": "Lamellar Armor"
+    },
+    "1007": {
+      "cost": {
+        "food": 600,
+        "gold": 300
+      },
+      "effects": [[1, 33, 0, -1, 3]],
+      "name": "Ordo Cavalry"
+    },
+    "1008": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Pastures"
+    },
+    "1009": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, No friendly damage"
+    },
+    "101": {
+      "cost": {
+        "food": 500
+      },
+      "effects": [[1, 6, 0, -1, 1], [6, 242, 0, -1, 1.5], [6, 243, 0, -1, 1.5], [6, 244, 0, -1, 1.5], [6, 245, 0, -1, 1.5]],
+      "name": "Feudal Age"
+    },
+    "1010": {
+      "cost": {},
+      "effects": [],
+      "name": "Dragon Ship"
+    },
+    "1011": {
+      "cost": {},
+      "effects": [[5, 7, -1, 101, 0.8696], [5, 448, -1, 101, 0.8696], [5, 546, -1, 101, 0.8696], [5, 93, -1, 101, 0.8696], [5, 441, -1, 101, 0.8696], [5, 6, -1, 101, 0.8696], [5, 358, -1, 101, 0.8696], [5, 359, -1, 101, 0.8696], [5, 1155, -1, 101, 0.8696], [5, 1010, -1, 101, 0.8696], [5, 1012, -1, 101, 0.8696], [5, 1786, -1, 101, 0.8696], [5, 1787, -1, 101, 0.8696], [5, 1788, -1, 101, 0.8696]],
+      "name": "C-Bonus, Skirms Spear Scout train 25% faster"
+    },
+    "1012": {
+      "cost": {
+        "food": 175,
+        "wood": 325
+      },
+      "effects": [[1, 288, 1, 69, 345], [1, 289, 1, -1, 3]],
+      "name": "Transhumance"
+    },
+    "1013": {
+      "cost": {
+        "food": 100,
+        "wood": 150
+      },
+      "effects": [[1, 288, 1, 69, 230], [1, 289, 1, -1, 2]],
+      "name": "Pastoralism"
+    },
+    "1014": {
+      "cost": {
+        "food": 50,
+        "wood": 100
+      },
+      "effects": [[1, 288, 1, 69, 115], [1, 289, 1, -1, 1]],
+      "name": "Domestication"
+    },
+    "102": {
+      "cost": {
+        "food": 800,
+        "gold": 200
+      },
+      "effects": [[1, 6, 0, -1, 2], [5, 1658, -1, 13, 1.3333], [5, 1660, -1, 13, 1.3333], [5, 1660, -1, 101, 0.75], [6, 242, 0, -1, 1.5], [6, 243, 0, -1, 1.5], [6, 244, 0, -1, 1.5], [6, 245, 0, -1, 1.5]],
+      "name": "Castle Age"
+    },
+    "103": {
+      "cost": {
+        "food": 1000,
+        "gold": 800
+      },
+      "effects": [[1, 6, 0, -1, 3], [6, 242, 0, -1, 1.5], [6, 243, 0, -1, 1.5], [6, 244, 0, -1, 1.5], [6, 245, 0, -1, 1.5]],
+      "name": "Imperial Age"
+    },
+    "1031": {
+      "cost": {},
+      "effects": [],
+      "name": "Wu Team Bonus"
+    },
+    "1033": {
+      "cost": {
+        "food": 350,
+        "gold": 250
+      },
+      "effects": [],
+      "name": "Heavy Hei Guang Cavalry"
+    },
+    "1035": {
+      "cost": {},
+      "effects": [],
+      "name": "Tiger Cavalry (make avail)"
+    },
+    "1036": {
+      "cost": {
+        "food": 1000,
+        "gold": 800
+      },
+      "effects": [],
+      "name": "Elite Tiger Cavalry"
+    },
+    "1037": {
+      "cost": {},
+      "effects": [],
+      "name": "Xianbei Raider (make avail)"
+    },
+    "1038": {
+      "cost": {},
+      "effects": [],
+      "name": "Cao Cao (make avail)"
+    },
+    "1039": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Bit Axe"
+    },
+    "1040": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Bow Saw"
+    },
+    "1041": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Two-Man Saw"
+    },
+    "1042": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Horse collar"
+    },
+    "1043": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Heavy Plow"
+    },
+    "1044": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Crop Rotation"
+    },
+    "1045": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Gold Mining"
+    },
+    "1046": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Gold Shaft"
+    },
+    "1047": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Stone Mining"
+    },
+    "1048": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Stone Shaft"
+    },
+    "1049": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Wheelbarrow"
+    },
+    "1050": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Hand Cart"
+    },
+    "1051": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Gillnets"
+    },
+    "1052": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Caravan"
+    },
+    "1053": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Guilds"
+    },
+    "1054": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Fre vill + Gillnets"
+    },
+    "1056": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Heavy Cav +15% HP + BL"
+    },
+    "1057": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Heavy Cav +30% HP + BL"
+    },
+    "1058": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Heavy Cav +15% HP"
+    },
+    "1059": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Heavy Cav +30% HP"
+    },
+    "1060": {
+      "cost": {},
+      "effects": [[5, 1940, -1, 100, 0.75], [5, 1942, -1, 100, 0.75], [5, 1948, -1, 100, 0.75]],
+      "name": "C-Bonus Cheaper Traction Treb"
+    },
+    "1061": {
+      "cost": {
+        "food": 250,
+        "wood": 300
+      },
+      "effects": [[1, 287, -1, -1, 3], [1, 33, 0, -1, 4]],
+      "name": "Tuntian"
+    },
+    "1062": {
+      "cost": {
+        "food": 600,
+        "gold": 450
+      },
+      "effects": [],
+      "name": "Ming Guang Armor"
+    },
+    "1063": {
+      "cost": {},
+      "effects": [],
+      "name": "White Feather Guard (make avail)"
+    },
+    "1064": {
+      "cost": {
+        "food": 900,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite White Feather Guard"
+    },
+    "1065": {
+      "cost": {},
+      "effects": [],
+      "name": "War Chariot (make avail)"
+    },
+    "1066": {
+      "cost": {},
+      "effects": [],
+      "name": "Liu Bei (make avail)"
+    },
+    "1067": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, cheaper archer upg"
+    },
+    "1068": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Siege +10% movement"
+    },
+    "1069": {
+      "cost": {
+        "food": 650,
+        "gold": 750
+      },
+      "effects": [],
+      "name": "Bolt Magazine"
+    },
+    "1070": {
+      "cost": {
+        "food": 350,
+        "gold": 300
+      },
+      "effects": [[1, 33, 0, -1, 6]],
+      "name": "Coiled Serpent Array"
+    },
+    "1071": {
+      "cost": {},
+      "effects": [[1, 502, -1, -1, 7], [1, 33, 0, -1, 16]],
+      "name": "C-Bonus, Lumberjacks food"
+    },
+    "1072": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Siege +15% movement"
+    },
+    "1073": {
+      "cost": {},
+      "effects": [],
+      "name": "Fire Archer (make avail)"
+    },
+    "1074": {
+      "cost": {
+        "food": 800,
+        "gold": 800
+      },
+      "effects": [],
+      "name": "Elite Fire Archer"
+    },
+    "1075": {
+      "cost": {},
+      "effects": [],
+      "name": "Jian Swordsman (make avail)"
+    },
+    "1076": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Jian & Hei Kuang attack"
+    },
+    "1079": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, free Careening, Dry Dock"
+    },
+    "1080": {
+      "cost": {
+        "food": 400,
+        "gold": 250
+      },
+      "effects": [[1, 277, 0, -1, 1], [1, 33, 0, -1, 10]],
+      "name": "Red Cliffs Tactics"
+    },
+    "1081": {
+      "cost": {
+        "gold": 300,
+        "wood": 600
+      },
+      "effects": [],
+      "name": "Sitting Tiger"
+    },
+    "1083": {
+      "cost": {},
+      "effects": [],
+      "name": "Sun Jian (make avail)"
+    },
+    "1084": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Military Buildings +65f"
+    },
+    "1085": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, inf regen Feudal"
+    },
+    "1086": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, inf regen Castle"
+    },
+    "1087": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, inf regen Imp"
+    },
+    "11": {
+      "cost": {
+        "food": 600,
+        "stone": 400
+      },
+      "effects": [],
+      "name": "Crenellations"
+    },
+    "1156": {
+      "cost": {},
+      "effects": [],
+      "name": ""
+    },
+    "12": {
+      "cost": {
+        "food": 250,
+        "wood": 250
+      },
+      "effects": [[1, 36, 1, 69, 175], [1, 237, 0, 36, 0.1]],
+      "name": "Crop Rotation"
+    },
+    "13": {
+      "cost": {
+        "food": 125,
+        "wood": 125
+      },
+      "effects": [[1, 36, 1, 69, 125], [5, 259, -1, 13, 1], [5, 214, -1, 13, 1], [4, 214, -1, 14, 1], [4, 259, -1, 14, 1], [1, 237, 0, 36, 0.1]],
+      "name": "Heavy Plow"
+    },
+    "1350": {
+      "cost": {},
+      "effects": [],
+      "name": "Champi Scout (Make avail)"
+    },
+    "1351": {
+      "cost": {
+        "food": 150,
+        "gold": 175
+      },
+      "effects": [],
+      "name": "Champi Warrior"
+    },
+    "1352": {
+      "cost": {
+        "food": 650,
+        "gold": 450
+      },
+      "effects": [],
+      "name": "Elite Champi Warrior"
+    },
+    "1363": {
+      "cost": {},
+      "effects": [],
+      "name": "Guecha Warrior (make avail)"
+    },
+    "1364": {
+      "cost": {
+        "gold": 600,
+        "wood": 750
+      },
+      "effects": [],
+      "name": "Elite Guecha Warrior"
+    },
+    "1365": {
+      "cost": {
+        "food": 300,
+        "gold": 350
+      },
+      "effects": [],
+      "name": "Herbalism"
+    },
+    "1366": {
+      "cost": {
+        "gold": 350,
+        "wood": 450
+      },
+      "effects": [[5, 185, -1, 101, 0.6667]],
+      "name": "Huaracas"
+    },
+    "1367": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Age up -50% gold"
+    },
+    "1368": {
+      "cost": {},
+      "effects": [[5, 2556, -1, 100, 0.67], [5, 2558, -1, 100, 0.67], [5, 2560, -1, 100, 0.67], [1, 33, 0, -1, 28]],
+      "name": "C-Bonus, Cheaper + Healing Settlement"
+    },
+    "1369": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Arch + Champi +1 armor Age2"
+    },
+    "1370": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Arch + Champi +1 armor Age3"
+    },
+    "1371": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Arch + Champi +1 armor Age4"
+    },
+    "1372": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Monks Faster Faith"
+    },
+    "1374": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Free Caravan and Guilds"
+    },
+    "1375": {
+      "cost": {},
+      "effects": [],
+      "name": "Kona (make avail)"
+    },
+    "1376": {
+      "cost": {
+        "food": 800,
+        "gold": 800
+      },
+      "effects": [],
+      "name": "Elite Kona"
+    },
+    "1377": {
+      "cost": {},
+      "effects": [],
+      "name": "Bolas Rider (make avail)"
+    },
+    "1378": {
+      "cost": {
+        "food": 800,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Bolas Rider"
+    },
+    "1379": {
+      "cost": {
+        "food": 300,
+        "gold": 350
+      },
+      "effects": [],
+      "name": "Malon"
+    },
+    "1380": {
+      "cost": {
+        "food": 500,
+        "gold": 450
+      },
+      "effects": [[1, 33, 0, -1, 51], [15, 2569, -1, 100, 0.85], [15, 2571, -1, 100, 0.85]],
+      "name": "Butalmapu"
+    },
+    "1381": {
+      "cost": {},
+      "effects": [[1, 215, 1, -1, 25], [1, 33, 0, -1, 29]],
+      "name": "C-Bonus, Forager productivity"
+    },
+    "1382": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Skirms Spear Settlements"
+    },
+    "1383": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Skirm Spear +5 HP Feudal"
+    },
+    "1384": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Skirm Spear +5 HP Castle"
+    },
+    "1385": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Skirm Spear +5 HP Imperial"
+    },
+    "1386": {
+      "cost": {},
+      "effects": [[1, 204, 0, -1, 82]],
+      "name": "C-Bonus, Reveal Castle"
+    },
+    "1388": {
+      "cost": {},
+      "effects": [],
+      "name": "Blackwood Archer (make avail)"
+    },
+    "1389": {
+      "cost": {
+        "food": 600,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Blackwood Archer"
+    },
+    "1390": {
+      "cost": {},
+      "effects": [],
+      "name": "Ibirapema Warrior (make avail)"
+    },
+    "1391": {
+      "cost": {
+        "food": 1000,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Elite Ibirapema Warrior"
+    },
+    "1392": {
+      "cost": {
+        "food": 400,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Caciques"
+    },
+    "1393": {
+      "cost": {
+        "food": 650,
+        "gold": 600
+      },
+      "effects": [[1, 33, 0, -1, 25]],
+      "name": "Curare"
+    },
+    "1394": {
+      "cost": {},
+      "effects": [[1, 91, 1, -1, 25], [1, 92, 1, -1, 25], [1, 93, 1, -1, 25], [1, 94, 1, -1, 25]],
+      "name": "C-Bonus, +25 each res"
+    },
+    "1395": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Settlement garrison"
+    },
+    "1396": {
+      "cost": {},
+      "effects": [[1, 33, 0, -1, 27], [1, 295, 0, -1, 0.15]],
+      "name": "C-Bonus, Unit Refund"
+    },
+    "1397": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Barracks + Range tech discount"
+    },
+    "1398": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Ships +15% HP"
+    },
+    "1399": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Ships +20% HP"
+    },
+    "14": {
+      "cost": {
+        "food": 75,
+        "wood": 75
+      },
+      "effects": [[1, 36, 1, 69, 75], [5, 259, -1, 13, 1], [5, 214, -1, 13, 1], [1, 237, 0, 36, 0.1]],
+      "name": "Horse Collar"
+    },
+    "140": {
+      "cost": {
+        "food": 100,
+        "wood": 250
+      },
+      "effects": [],
+      "name": "Guard Tower"
+    },
+    "1400": {
+      "cost": {},
+      "effects": [],
+      "name": "Temple Guard (make avail)"
+    },
+    "1401": {
+      "cost": {
+        "food": 500,
+        "gold": 650
+      },
+      "effects": [],
+      "name": "Elite Temple Guard"
+    },
+    "1402": {
+      "cost": {
+        "food": 90,
+        "gold": 60
+      },
+      "effects": [],
+      "name": "Champi Runner"
+    },
+    "1403": {
+      "cost": {},
+      "effects": [],
+      "name": "Tupi team bonus"
+    },
+    "1404": {
+      "cost": {
+        "food": 250,
+        "wood": 150
+      },
+      "effects": [[1, 203, 0, -1, -1], [5, -1, 21, 101, 0.75], [5, -1, 22, 101, 0.75], [5, -1, 2, 101, 0.75], [5, -1, 20, 101, 0.75]],
+      "name": "Circumnavigation"
+    },
+    "1405": {
+      "cost": {},
+      "effects": [[5, 93, -1, 101, 2.15], [5, 358, -1, 101, 2.15], [5, 359, -1, 101, 2.15], [5, 7, -1, 101, 2.15], [5, 6, -1, 101, 2.15], [5, 1155, -1, 101, 2.15]],
+      "name": "C-Bonus, Skirms Spear Settlements Feudal"
+    },
+    "1406": {
+      "cost": {},
+      "effects": [[5, 93, -1, 101, 0.75], [5, 358, -1, 101, 0.75], [5, 359, -1, 101, 0.75], [5, 7, -1, 101, 0.75], [5, 6, -1, 101, 0.75], [5, 1155, -1, 101, 0.75]],
+      "name": "C-Bonus, Skirms Spear Settlements Castle"
+    },
+    "1407": {
+      "cost": {},
+      "effects": [[5, 93, -1, 101, 0.6202], [5, 358, -1, 101, 0.6202], [5, 359, -1, 101, 0.6202], [5, 7, -1, 101, 0.6202], [5, 6, -1, 101, 0.6202], [5, 1155, -1, 101, 0.6202]],
+      "name": "C-Bonus, Skirms Spear Settlements Imperia;"
+    },
+    "1408": {
+      "cost": {},
+      "effects": [[1, 0, 1, -1, 25], [1, 1, 1, -1, 25], [1, 2, 1, -1, 25], [1, 3, 1, -1, 25]],
+      "name": "Post-TC +25 each res"
+    },
+    "1451": {
+      "cost": {
+        "food": 1000,
+        "gold": 650
+      },
+      "effects": [],
+      "name": "Heavy Mounted Crossbowman"
+    },
+    "1452": {
+      "cost": {
+        "food": 300,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Cranequins"
+    },
+    "1454": {
+      "cost": {
+        "food": 750,
+        "gold": 475
+      },
+      "effects": [],
+      "name": "Elite Varangian Guard"
+    },
+    "1461": {
+      "cost": {},
+      "effects": [],
+      "name": "Hearth Troop (make avail)"
+    },
+    "1462": {
+      "cost": {
+        "gold": 700,
+        "wood": 750
+      },
+      "effects": [],
+      "name": "Elite Hearth Troop"
+    },
+    "1464": {
+      "cost": {
+        "food": 525,
+        "gold": 475
+      },
+      "effects": [[1, 33, 0, -1, 31]],
+      "name": "Shield Wall"
+    },
+    "1465": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Dropsites +35 food, +10 stone"
+    },
+    "1469": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Castle/TC Foot Soldiers Discount"
+    },
+    "1470": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Longboats and Catapult Galleon +20% HP"
+    },
+    "1471": {
+      "cost": {},
+      "effects": [],
+      "name": "Jarl (make avail)"
+    },
+    "1472": {
+      "cost": {
+        "food": 825,
+        "gold": 725
+      },
+      "effects": [],
+      "name": "Elite Jarl"
+    },
+    "1473": {
+      "cost": {
+        "food": 500,
+        "gold": 300
+      },
+      "effects": [],
+      "name": "Vendel Legacy"
+    },
+    "1474": {
+      "cost": {
+        "food": 475,
+        "gold": 400
+      },
+      "effects": [],
+      "name": "Gothikon"
+    },
+    "1475": {
+      "cost": {},
+      "effects": [[1, 33, 0, -1, 34], [1, 298, 0, -1, 10.01]],
+      "name": "C-Bonus, gold from sheep, hunt, fishing ships"
+    },
+    "1478": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, VG attack +25% faster"
+    },
+    "1479": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Lonbgoats and Catapult Galleon attack +15% faster"
+    },
+    "1481": {
+      "cost": {},
+      "effects": [],
+      "name": "Jomsviking (make avail)"
+    },
+    "1482": {
+      "cost": {
+        "food": 825,
+        "gold": 825
+      },
+      "effects": [],
+      "name": "Elite Jomsviking"
+    },
+    "1483": {
+      "cost": {
+        "gold": 900,
+        "wood": 950
+      },
+      "effects": [],
+      "name": "Northmen's Fury"
+    },
+    "1484": {
+      "cost": {
+        "food": 250,
+        "gold": 450
+      },
+      "effects": [[1, 33, 0, -1, 30]],
+      "name": "Hamask"
+    },
+    "1485": {
+      "cost": {},
+      "effects": [[1, 291, -1, -1, 250], [1, 33, 0, -1, 36], [11, 33, 0, -1, 36]],
+      "name": "C-Bonus, Razing Bounty"
+    },
+    "1486": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Longboats & VG move +10% faster"
+    },
+    "1488": {
+      "cost": {},
+      "effects": [[6, 297, -1, -1, 1.3333]],
+      "name": "C-Bonus, VG +33% more gold"
+    },
+    "1489": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Bloodlines +65% more effective"
+    },
+    "1490": {
+      "cost": {},
+      "effects": [[5, 17, -1, 13, 1.0835], [5, 128, -1, 13, 1.0835], [5, 204, -1, 13, 1.0835], [5, 846, -1, 13, 1.0835], [5, 2149, -1, 13, 1.0835]],
+      "name": "C-Bonus, Caravan +65% more effective"
+    },
+    "1491": {
+      "cost": {
+        "food": 350,
+        "gold": 200
+      },
+      "effects": [[5, -1, 18, 101, 0.75]],
+      "name": "Clerical Recruitment"
+    },
+    "1492": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Barracks & Siege Workshop upgrades no gold"
+    },
+    "1493": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Towers and Castles x2 arrows"
+    },
+    "1494": {
+      "cost": {},
+      "effects": [[1, 299, 1, -1, 5.01], [1, 33, 0, -1, 35]],
+      "name": "C-Bonus, Villagers & Fishing Ships +10% food"
+    },
+    "1496": {
+      "cost": {
+        "food": 400,
+        "gold": 250
+      },
+      "effects": [[5, 2700, -1, 105, 0.6], [5, 2701, -1, 105, 0.6]],
+      "name": "Ordonnance Companies"
+    },
+    "15": {
+      "cost": {
+        "food": 300,
+        "gold": 200
+      },
+      "effects": [[1, 78, 0, -1, 0.15]],
+      "name": "Guilds"
+    },
+    "152": {
+      "cost": {},
+      "effects": [[5, -1, 0, 103, 0.85], [5, -1, 35, 103, 0.85], [5, -1, 6, 103, 0.85], [5, -1, 36, 103, 0.85], [5, -1, 47, 103, 0.85], [5, -1, 12, 103, 0.85], [5, -1, 44, 103, 0.85], [5, -1, 23, 103, 0.85]],
+      "name": "C-Bonus, Military cost -15%"
+    },
+    "153": {
+      "cost": {},
+      "effects": [[5, -1, 0, 103, 1.174], [5, -1, 35, 103, 1.174], [5, -1, 6, 103, 1.174], [5, -1, 36, 103, 1.174], [5, -1, 47, 103, 1.174], [5, -1, 12, 103, 1.174], [5, -1, 44, 103, 1.174], [5, -1, 23, 103, 1.174], [5, -1, 0, 103, 0.8], [5, -1, 35, 103, 0.8], [5, -1, 6, 103, 0.8], [5, -1, 36, 103, 0.8], [5, -1, 47, 103, 0.8], [5, -1, 12, 103, 0.8], [5, -1, 44, 103, 0.8], [5, -1, 23, 103, 0.8]],
+      "name": "C-Bonus, Military cost -20%"
+    },
+    "154": {
+      "cost": {},
+      "effects": [[5, -1, 0, 103, 1.25], [5, -1, 35, 103, 1.25], [5, -1, 6, 103, 1.25], [5, -1, 36, 103, 1.25], [5, -1, 47, 103, 1.25], [5, -1, 12, 103, 1.25], [5, -1, 44, 103, 1.25], [5, -1, 23, 103, 1.25], [5, -1, 0, 103, 0.75], [5, -1, 35, 103, 0.75], [5, -1, 6, 103, 0.75], [5, -1, 36, 103, 0.75], [5, -1, 47, 103, 0.75], [5, -1, 12, 103, 0.75], [5, -1, 44, 103, 0.75], [5, -1, 23, 103, 0.75]],
+      "name": "C-Bonus, Military cost -25%"
+    },
+    "155": {
+      "cost": {},
+      "effects": [[5, -1, 0, 103, 1.328], [5, -1, 35, 103, 1.328], [5, -1, 6, 103, 1.328], [5, -1, 36, 103, 1.328], [5, -1, 47, 103, 1.328], [5, -1, 12, 103, 1.328], [5, -1, 44, 103, 1.328], [5, -1, 23, 103, 1.328], [5, -1, 0, 103, 0.7], [5, -1, 35, 103, 0.7], [5, -1, 6, 103, 0.7], [5, -1, 36, 103, 0.7], [5, -1, 47, 103, 0.7], [5, -1, 12, 103, 0.7], [5, -1, 44, 103, 0.7], [5, -1, 23, 103, 0.7]],
+      "name": "C-Bonus, Military cost -30%"
+    },
+    "156": {
+      "cost": {},
+      "effects": [[5, 109, -1, 104, 0.85], [5, 618, -1, 104, 0.85], [5, 619, -1, 104, 0.85], [5, 620, -1, 104, 0.85], [5, 621, -1, 104, 0.85], [5, 71, -1, 104, 0.85], [5, 614, -1, 104, 0.85], [5, 615, -1, 104, 0.85], [5, 616, -1, 104, 0.85], [5, 617, -1, 104, 0.85], [5, 141, -1, 104, 0.85], [5, 481, -1, 104, 0.85], [5, 482, -1, 104, 0.85], [5, 483, -1, 104, 0.85], [5, 484, -1, 104, 0.85], [5, 142, -1, 104, 0.85], [5, 611, -1, 104, 0.85], [5, 612, -1, 104, 0.85], [5, 613, -1, 104, 0.85], [5, 597, -1, 104, 0.85]],
+      "name": "C-Bonus, TC Wood cost"
+    },
+    "158": {
+      "cost": {},
+      "effects": [[5, 109, -1, 106, 0.85], [5, 618, -1, 106, 0.85], [5, 619, -1, 106, 0.85], [5, 620, -1, 106, 0.85], [5, 621, -1, 106, 0.85], [5, 71, -1, 106, 0.85], [5, 614, -1, 106, 0.85], [5, 615, -1, 106, 0.85], [5, 616, -1, 106, 0.85], [5, 617, -1, 106, 0.85], [5, 141, -1, 106, 0.85], [5, 481, -1, 106, 0.85], [5, 482, -1, 106, 0.85], [5, 483, -1, 106, 0.85], [5, 484, -1, 106, 0.85], [5, 142, -1, 106, 0.85], [5, 611, -1, 106, 0.85], [5, 612, -1, 106, 0.85], [5, 613, -1, 106, 0.85], [5, 597, -1, 106, 0.85]],
+      "name": "C-Bonus, TC Stone cost"
+    },
+    "159": {
+      "cost": {},
+      "effects": [[5, 621, -1, 101, 0.7692], [5, 617, -1, 101, 0.7692], [5, 484, -1, 101, 0.7692], [5, 597, -1, 101, 0.7692]],
+      "name": "C-Bonus, TC constr time"
+    },
+    "16": {
+      "cost": {
+        "food": 450,
+        "gold": 250
+      },
+      "effects": [],
+      "name": "Anarchy"
+    },
+    "17": {
+      "cost": {
+        "food": 300,
+        "gold": 200
+      },
+      "effects": [[1, 46, 0, -1, 0]],
+      "name": "Banking"
+    },
+    "182": {
+      "cost": {
+        "food": 175,
+        "wood": 75
+      },
+      "effects": [[5, 579, -1, 13, 1.15], [5, 581, -1, 13, 1.15]],
+      "name": "Gold Shaft Mining"
+    },
+    "186": {
+      "cost": {},
+      "effects": [[1, 269, 0, -1, 300]],
+      "name": "C-Bonus, Tech reward"
+    },
+    "190": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, CA vs Archers"
+    },
+    "194": {
+      "cost": {
+        "food": 200,
+        "wood": 100
+      },
+      "effects": [],
+      "name": "Fortified Wall"
+    },
+    "197": {
+      "cost": {
+        "food": 160,
+        "gold": 90
+      },
+      "effects": [],
+      "name": "Pikeman"
+    },
+    "199": {
+      "cost": {
+        "food": 100,
+        "gold": 50
+      },
+      "effects": [],
+      "name": "Fletching"
+    },
+    "2": {
+      "cost": {
+        "food": 1000,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Tarkan"
+    },
+    "200": {
+      "cost": {
+        "food": 200,
+        "gold": 100
+      },
+      "effects": [],
+      "name": "Bodkin Arrow"
+    },
+    "201": {
+      "cost": {
+        "food": 300,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Bracer"
+    },
+    "202": {
+      "cost": {
+        "food": 100,
+        "wood": 50
+      },
+      "effects": [[5, 218, -1, 13, 1.2], [5, 123, -1, 13, 1.2]],
+      "name": "Double-Bit Axe"
+    },
+    "203": {
+      "cost": {
+        "food": 150,
+        "wood": 100
+      },
+      "effects": [[5, 218, -1, 13, 1.2], [5, 123, -1, 13, 1.2], [4, 218, -1, 14, 0], [4, 123, -1, 14, 0]],
+      "name": "Bow Saw"
+    },
+    "207": {
+      "cost": {
+        "food": 150,
+        "gold": 65
+      },
+      "effects": [],
+      "name": "Long Swordsman"
+    },
+    "209": {
+      "cost": {
+        "food": 300,
+        "gold": 300
+      },
+      "effects": [],
+      "name": "Cavalier"
+    },
+    "21": {
+      "cost": {
+        "food": 500,
+        "wood": 300
+      },
+      "effects": [[1, 33, 0, -1, 56]],
+      "name": "Atheism"
+    },
+    "211": {
+      "cost": {
+        "food": 100
+      },
+      "effects": [],
+      "name": "Padded Archer Armor"
+    },
+    "212": {
+      "cost": {
+        "food": 150,
+        "gold": 150
+      },
+      "effects": [],
+      "name": "Leather Archer Armor"
+    },
+    "213": {
+      "cost": {
+        "food": 175,
+        "wood": 50
+      },
+      "effects": [[5, -1, 4, 14, 1.2695]],
+      "name": "Wheelbarrow"
+    },
+    "215": {
+      "cost": {
+        "food": 100
+      },
+      "effects": [],
+      "name": "Squires"
+    },
+    "217": {
+      "cost": {
+        "food": 200,
+        "gold": 100
+      },
+      "effects": [],
+      "name": "Two-Handed Swordsman"
+    },
+    "218": {
+      "cost": {
+        "food": 900,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Heavy Cavalry Archer"
+    },
+    "219": {
+      "cost": {
+        "food": 250,
+        "gold": 250
+      },
+      "effects": [],
+      "name": "Ring Archer Armor"
+    },
+    "22": {
+      "cost": {
+        "gold": 50
+      },
+      "effects": [],
+      "name": "Loom"
+    },
+    "221": {
+      "cost": {
+        "food": 300,
+        "wood": 200
+      },
+      "effects": [[5, 123, -1, 13, 1.1], [5, 218, -1, 13, 1.1]],
+      "name": "Two-Man Saw"
+    },
+    "222": {
+      "cost": {
+        "food": 100,
+        "gold": 40
+      },
+      "effects": [],
+      "name": "Man-at-Arms"
+    },
+    "223": {
+      "cost": {},
+      "effects": [[1, 91, 1, -1, 50], [1, 92, 1, -1, 50]],
+      "name": "C-Bonus, +50f +50w"
+    },
+    "224": {
+      "cost": {},
+      "effects": [[1, 94, 1, -1, 50]],
+      "name": "C-Bonus, +50g"
+    },
+    "225": {
+      "cost": {},
+      "effects": [[1, 92, 1, -1, -100]],
+      "name": "C-Bonus, -100w"
+    },
+    "226": {
+      "cost": {},
+      "effects": [[1, 91, 1, -1, -200], [1, 92, 1, -1, -50]],
+      "name": "C-Bonus, -200f -50w"
+    },
+    "227": {
+      "cost": {},
+      "effects": [[1, 91, 1, -1, -50]],
+      "name": "C-Bonus, -50f"
+    },
+    "228": {
+      "cost": {},
+      "effects": [[1, 93, 1, -1, 100]],
+      "name": "C-Bonus, +100s"
+    },
+    "23": {
+      "cost": {
+        "food": 200,
+        "gold": 100
+      },
+      "effects": [[1, 46, 0, -1, 0.2]],
+      "name": "Coinage"
+    },
+    "230": {
+      "cost": {
+        "food": 0,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Block Printing"
+    },
+    "231": {
+      "cost": {
+        "food": 0,
+        "gold": 175
+      },
+      "effects": [],
+      "name": "Sanctity"
+    },
+    "233": {
+      "cost": {
+        "food": 0,
+        "gold": 120
+      },
+      "effects": [],
+      "name": "Illumination"
+    },
+    "236": {
+      "cost": {
+        "food": 325,
+        "gold": 360
+      },
+      "effects": [],
+      "name": "Heavy Camel Rider"
+    },
+    "237": {
+      "cost": {
+        "food": 450,
+        "gold": 350
+      },
+      "effects": [],
+      "name": "Arbalester"
+    },
+    "238": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Start w/ Horse"
+    },
+    "239": {
+      "cost": {
+        "food": 800,
+        "wood": 750
+      },
+      "effects": [],
+      "name": "Heavy Scorpion"
+    },
+    "24": {
+      "cost": {
+        "food": 450,
+        "gold": 750
+      },
+      "effects": [],
+      "name": "Garland Wars"
+    },
+    "241": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Disable Horse"
+    },
+    "242": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Disable Horse2"
+    },
+    "244": {
+      "cost": {
+        "gold": 300,
+        "wood": 250
+      },
+      "effects": [],
+      "name": "Heavy Demolition Ship"
+    },
+    "246": {
+      "cost": {},
+      "effects": [],
+      "name": "Fast Fire Ship"
+    },
+    "249": {
+      "cost": {
+        "food": 300,
+        "wood": 200
+      },
+      "effects": [[5, -1, 4, 14, 1.5]],
+      "name": "Hand Cart"
+    },
+    "252": {
+      "cost": {
+        "food": 0,
+        "gold": 140
+      },
+      "effects": [],
+      "name": "Fervor"
+    },
+    "254": {
+      "cost": {
+        "food": 150,
+        "gold": 50
+      },
+      "effects": [],
+      "name": "Light Cavalry"
+    },
+    "255": {
+      "cost": {
+        "food": 1000
+      },
+      "effects": [],
+      "name": "Siege Ram"
+    },
+    "257": {
+      "cost": {
+        "food": 800,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Onager"
+    },
+    "259": {
+      "cost": {},
+      "effects": [[1, 0, 1, -1, 50], [1, 1, 1, -1, 50]],
+      "name": "Post-TC +50f +50w"
+    },
+    "26": {
+      "cost": {},
+      "effects": [],
+      "name": "Plumed Archer (make avail)"
+    },
+    "260": {
+      "cost": {},
+      "effects": [[1, 3, 1, -1, 50]],
+      "name": "Post-TC +50g"
+    },
+    "261": {
+      "cost": {},
+      "effects": [[1, 2, 1, -1, 100]],
+      "name": "Post-TC +100s"
+    },
+    "262": {
+      "cost": {},
+      "effects": [],
+      "name": "Samurai (make avail)"
+    },
+    "263": {
+      "cost": {},
+      "effects": [],
+      "name": "Longbow (make avail)"
+    },
+    "264": {
+      "cost": {
+        "food": 650,
+        "gold": 350
+      },
+      "effects": [],
+      "name": "Champion"
+    },
+    "265": {
+      "cost": {
+        "food": 1300,
+        "gold": 750
+      },
+      "effects": [],
+      "name": "Paladin"
+    },
+    "267": {
+      "cost": {},
+      "effects": [],
+      "name": "Cataphract (make avail)"
+    },
+    "268": {
+      "cost": {},
+      "effects": [],
+      "name": "Chu-Ko-Nu (make avail)"
+    },
+    "269": {
+      "cost": {},
+      "effects": [],
+      "name": "Mameluke (make avail)"
+    },
+    "27": {
+      "cost": {
+        "food": 700,
+        "wood": 1000
+      },
+      "effects": [],
+      "name": "Elite Plumed Archer"
+    },
+    "271": {
+      "cost": {},
+      "effects": [],
+      "name": "Jannisary (make avail)"
+    },
+    "273": {
+      "cost": {},
+      "effects": [],
+      "name": "Mobile Siege Unit (make avail)"
+    },
+    "274": {
+      "cost": {},
+      "effects": [],
+      "name": "War Elephant (make avail)"
+    },
+    "275": {
+      "cost": {},
+      "effects": [],
+      "name": "Throwing Axemen (make avail)"
+    },
+    "276": {
+      "cost": {},
+      "effects": [],
+      "name": "Teutonic Knight (make avail)"
+    },
+    "277": {
+      "cost": {},
+      "effects": [],
+      "name": "Woad Berserker (make avail)"
+    },
+    "278": {
+      "cost": {
+        "food": 100,
+        "wood": 75
+      },
+      "effects": [[5, 124, -1, 13, 1.15], [5, 220, -1, 13, 1.15]],
+      "name": "Stone Mining"
+    },
+    "279": {
+      "cost": {
+        "food": 175,
+        "wood": 75
+      },
+      "effects": [[5, 220, -1, 13, 1.15], [5, 124, -1, 13, 1.15]],
+      "name": "Stone Shaft Mining"
+    },
+    "28": {
+      "cost": {
+        "gold": 200,
+        "wood": 300
+      },
+      "effects": [[1, 33, 0, -1, 7]],
+      "name": "Bimaristan"
+    },
+    "280": {
+      "cost": {
+        "food": 300,
+        "gold": 100
+      },
+      "effects": [],
+      "name": "Town Patrol"
+    },
+    "283": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Building HP x1.5"
+    },
+    "284": {
+      "cost": {},
+      "effects": [[5, 7, -1, 100, 0.75], [5, 1755, -1, 100, 0.75], [5, 329, -1, 100, 0.75], [5, 93, -1, 100, 0.75], [5, 330, -1, 100, 0.75], [5, 6, -1, 100, 0.75], [5, 358, -1, 100, 0.75], [5, 359, -1, 100, 0.75], [5, 1155, -1, 100, 0.75], [5, 1010, -1, 100, 0.75], [5, 1012, -1, 100, 0.75], [5, 1786, -1, 100, 0.75], [5, 1787, -1, 100, 0.75], [5, 1788, -1, 100, 0.75]],
+      "name": "C-Bonus, Skirms Pikes cost -25%"
+    },
+    "286": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Light Cavalry +20% HP + BL"
+    },
+    "287": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Light Cavalry +30% HP + BL"
+    },
+    "288": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Light Cavalry +20% HP"
+    },
+    "289": {
+      "cost": {},
+      "effects": [],
+      "name": "[EW] Remove hun houses"
+    },
+    "29": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +5 monk HP"
+    },
+    "290": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Cavalry +20% HP"
+    },
+    "299": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Sheep annex HP"
+    },
+    "3": {
+      "cost": {
+        "gold": 450,
+        "wood": 750
+      },
+      "effects": [],
+      "name": "Yeomen"
+    },
+    "30": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +5 monk HP"
+    },
+    "300": {
+      "cost": {},
+      "effects": [[5, 579, -1, 13, 1.25], [5, 581, -1, 13, 1.25]],
+      "name": "C-Bonus, Mining +25%"
+    },
+    "301": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Gunpowder +25% HP"
+    },
+    "302": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Start w/ 6 villagers"
+    },
+    "303": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Extra sheep from TC"
+    },
+    "304": {
+      "cost": {},
+      "effects": [[1, 85, 0, -1, 1]],
+      "name": "C-Bonus, Techs -15% cost"
+    },
+    "305": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Sheep from second TC"
+    },
+    "306": {
+      "cost": {},
+      "effects": [[5, -1, 21, 13, 1.05]],
+      "name": "C-Bonus, Better Fishing Ships"
+    },
+    "31": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +5 monk HP"
+    },
+    "310": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Sheep bonus age3 start"
+    },
+    "312": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Camels +25% HP"
+    },
+    "314": {
+      "cost": {},
+      "effects": [[5, 50, -1, 100, 0.6], [5, 1187, -1, 100, 0.6]],
+      "name": "C-Bonus, Cheap Farms"
+    },
+    "315": {
+      "cost": {
+        "food": 150,
+        "gold": 150
+      },
+      "effects": [[5, 87, -1, 13, 1.33], [5, 12, -1, 13, 1.33], [5, 101, -1, 13, 1.33], [5, 82, -1, 13, 1.33], [5, 10, -1, 13, 1.33], [5, 14, -1, 13, 1.33], [5, 498, -1, 13, 1.33], [5, 132, -1, 13, 1.33], [5, 20, -1, 13, 1.33], [5, 86, -1, 13, 1.33], [5, 153, -1, 13, 1.33], [5, 1251, -1, 13, 1.33], [5, 1665, -1, 13, 1.33], [5, 2117, -1, 13, 1.33], [5, 2118, -1, 13, 1.33], [5, 2119, -1, 13, 1.33]],
+      "name": "Conscription"
+    },
+    "316": {
+      "cost": {
+        "food": 0,
+        "gold": 475
+      },
+      "effects": [[1, 28, 0, -1, 1], [1, 29, 0, -1, 1]],
+      "name": "Redemption"
+    },
+    "319": {
+      "cost": {
+        "food": 0,
+        "gold": 325
+      },
+      "effects": [[1, 27, 0, -1, 1]],
+      "name": "Atonement"
+    },
+    "32": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +5 monk HP"
+    },
+    "320": {
+      "cost": {
+        "food": 1450,
+        "gold": 1000
+      },
+      "effects": [],
+      "name": "Siege Onager"
+    },
+    "321": {
+      "cost": {
+        "food": 400,
+        "wood": 200
+      },
+      "effects": [],
+      "name": "Sappers"
+    },
+    "322": {
+      "cost": {
+        "food": 200,
+        "stone": 100
+      },
+      "effects": [],
+      "name": "Murder Holes"
+    },
+    "323": {
+      "cost": {},
+      "effects": [[1, 3, 1, -1, -20]],
+      "name": "Exclude Age2 from tech reward"
+    },
+    "324": {
+      "cost": {},
+      "effects": [[1, 3, 1, -1, -20]],
+      "name": "Exclude Age3 from tech reward"
+    },
+    "325": {
+      "cost": {},
+      "effects": [[5, 82, -1, 100, 0.85]],
+      "name": "C-Bonus, Castle 15% cheaper"
+    },
+    "326": {
+      "cost": {},
+      "effects": [[1, 3, 1, -1, -20]],
+      "name": "Exclude Age4 from tech reward"
+    },
+    "327": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Inf v Building Age2"
+    },
+    "328": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Inf v Building Age3"
+    },
+    "329": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Inf v Building Age4"
+    },
+    "33": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +5 monk HP"
+    },
+    "330": {
+      "cost": {},
+      "effects": [[5, 82, -1, 100, 0.8824]],
+      "name": "C-Bonus, Castle 25% cheaper"
+    },
+    "333": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Tower Arrows"
+    },
+    "334": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Inf Cav +1 armor Age3"
+    },
+    "335": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Inf Cav +1 armor Age4"
+    },
+    "336": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, TC + Atk"
+    },
+    "337": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Spr Xport Ship"
+    },
+    "34": {
+      "cost": {
+        "gold": 100,
+        "wood": 150
+      },
+      "effects": [],
+      "name": "Medium Warships"
+    },
+    "340": {
+      "cost": {},
+      "effects": [[5, 68, -1, 100, 0.5], [5, 562, -1, 100, 0.5], [5, 584, -1, 100, 0.5], [5, 129, -1, 100, 0.5], [5, 130, -1, 100, 0.5], [5, 131, -1, 100, 0.5], [5, 585, -1, 100, 0.5], [5, 586, -1, 100, 0.5], [5, 587, -1, 100, 0.5], [5, 563, -1, 100, 0.5], [5, 564, -1, 100, 0.5], [5, 565, -1, 100, 0.5]],
+      "name": "C-Bonus, Gather Price"
+    },
+    "341": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Inf Attack Spd"
+    },
+    "342": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, TC Productivity"
+    },
+    "343": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Instant Loom"
+    },
+    "344": {
+      "cost": {},
+      "effects": [[5, -1, 6, 100, 0.85]],
+      "name": "C-Bonus, Infantry Cost -15%"
+    },
+    "345": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Unit Cost 35%"
+    },
+    "346": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Unit Cost 50%"
+    },
+    "347": {
+      "cost": {},
+      "effects": [[1, 90, 0, -1, 8]],
+      "name": "C-Bonus, Monk Heal Range"
+    },
+    "349": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Super Dock"
+    },
+    "35": {
+      "cost": {
+        "gold": 315,
+        "wood": 400
+      },
+      "effects": [],
+      "name": "Heavy Warships"
+    },
+    "350": {
+      "cost": {},
+      "effects": [[1, 85, 0, -1, 0.95]],
+      "name": "C-Bonus, Tec Cost"
+    },
+    "351": {
+      "cost": {},
+      "effects": [[1, 85, 0, -1, 0.9]],
+      "name": "C-Bonus, Tec Cost"
+    },
+    "352": {
+      "cost": {},
+      "effects": [[1, 85, 0, -1, 0.85]],
+      "name": "C-Bonus, Tec Cost"
+    },
+    "353": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Tower Arrows"
+    },
+    "354": {
+      "cost": {},
+      "effects": [],
+      "name": "Turk Castle"
+    },
+    "355": {
+      "cost": {},
+      "effects": [[1, 78, 0, -1, 0.05], [4, 84, -1, 104, -100], [4, 116, -1, 104, -100], [4, 137, -1, 104, -100]],
+      "name": "C-Bonus, Market"
+    },
+    "36": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +5 monk HP"
+    },
+    "360": {
+      "cost": {
+        "food": 850,
+        "gold": 850
+      },
+      "effects": [],
+      "name": "Elite Longbowman"
+    },
+    "361": {
+      "cost": {
+        "food": 1200,
+        "gold": 800
+      },
+      "effects": [],
+      "name": "Elite Cataphract"
+    },
+    "362": {
+      "cost": {
+        "food": 1300,
+        "gold": 1300
+      },
+      "effects": [],
+      "name": "Elite Chu Ko Nu"
+    },
+    "363": {
+      "cost": {
+        "food": 850,
+        "gold": 550
+      },
+      "effects": [],
+      "name": "Elite Throwing Axeman"
+    },
+    "364": {
+      "cost": {
+        "food": 950,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Teutonic Knight"
+    },
+    "365": {
+      "cost": {
+        "food": 1200,
+        "gold": 550
+      },
+      "effects": [],
+      "name": "Elite Huskarl"
+    },
+    "366": {
+      "cost": {
+        "food": 750,
+        "gold": 650
+      },
+      "effects": [],
+      "name": "Elite Samurai"
+    },
+    "367": {
+      "cost": {
+        "food": 1350,
+        "gold": 800
+      },
+      "effects": [],
+      "name": "Elite War Elephant"
+    },
+    "368": {
+      "cost": {
+        "food": 600,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Mameluke"
+    },
+    "369": {
+      "cost": {
+        "food": 850,
+        "gold": 750
+      },
+      "effects": [],
+      "name": "Elite Janissary"
+    },
+    "370": {
+      "cost": {
+        "food": 1000,
+        "gold": 800
+      },
+      "effects": [],
+      "name": "Elite Woad Raider"
+    },
+    "371": {
+      "cost": {
+        "food": 1100,
+        "gold": 675
+      },
+      "effects": [],
+      "name": "Elite Mangudai"
+    },
+    "372": {
+      "cost": {
+        "food": 750,
+        "gold": 475
+      },
+      "effects": [],
+      "name": "Elite Longship"
+    },
+    "373": {
+      "cost": {
+        "food": 1000,
+        "gold": 300
+      },
+      "effects": [[5, -1, 21, 104, 0.8], [5, -1, 22, 104, 0.8], [5, -1, 2, 104, 0.8], [5, -1, 20, 104, 0.8], [5, -1, 21, 101, 0.65], [5, -1, 22, 101, 0.65], [5, -1, 2, 101, 0.65], [5, -1, 20, 101, 0.65]],
+      "name": "Shipwright"
+    },
+    "374": {
+      "cost": {
+        "food": 100,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Careening"
+    },
+    "375": {
+      "cost": {
+        "food": 200,
+        "gold": 400
+      },
+      "effects": [],
+      "name": "Dry Dock"
+    },
+    "376": {
+      "cost": {
+        "gold": 500,
+        "wood": 525
+      },
+      "effects": [],
+      "name": "Elite Cannon Galleon"
+    },
+    "377": {
+      "cost": {
+        "food": 500,
+        "wood": 600
+      },
+      "effects": [],
+      "name": "Siege Engineers"
+    },
+    "379": {
+      "cost": {
+        "food": 400,
+        "wood": 400
+      },
+      "effects": [],
+      "name": "Hoardings"
+    },
+    "38": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +5 monk HP"
+    },
+    "380": {
+      "cost": {
+        "food": 350,
+        "gold": 100
+      },
+      "effects": [],
+      "name": "Heated Shot"
+    },
+    "381": {
+      "cost": {},
+      "effects": [[5, 109, -1, 104, 0.5], [5, 618, -1, 104, 0.5], [5, 619, -1, 104, 0.5], [5, 620, -1, 104, 0.5], [5, 621, -1, 104, 0.5], [5, 71, -1, 104, 0.5], [5, 614, -1, 104, 0.5], [5, 615, -1, 104, 0.5], [5, 616, -1, 104, 0.5], [5, 617, -1, 104, 0.5], [5, 141, -1, 104, 0.5], [5, 481, -1, 104, 0.5], [5, 482, -1, 104, 0.5], [5, 483, -1, 104, 0.5], [5, 484, -1, 104, 0.5], [5, 142, -1, 104, 0.5], [5, 611, -1, 104, 0.5], [5, 612, -1, 104, 0.5], [5, 613, -1, 104, 0.5], [5, 597, -1, 104, 0.5]],
+      "name": "C-Bonus, 1/2 TCs"
+    },
+    "382": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +1 Archer range"
+    },
+    "383": {
+      "cost": {},
+      "effects": [[5, 592, -1, 13, 1.25], [5, 590, -1, 13, 1.25]],
+      "name": "C-Bonus, +25% Shepherd"
+    },
+    "384": {
+      "cost": {
+        "food": 200,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Eagle Warrior"
+    },
+    "385": {
+      "cost": {},
+      "effects": [[5, 123, -1, 13, 1.15], [5, 218, -1, 13, 1.15]],
+      "name": "C-Bonus, Lumberjacks 15% faster"
+    },
+    "386": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Siege fire rate"
+    },
+    "388": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Light Cavalry +30% HP"
+    },
+    "389": {
+      "cost": {},
+      "effects": [[5, 216, -1, 13, 1.4], [5, 122, -1, 13, 1.4]],
+      "name": "C-Bonus, Hunters 40% faster"
+    },
+    "39": {
+      "cost": {
+        "food": 150
+      },
+      "effects": [],
+      "name": "Husbandry"
+    },
+    "390": {
+      "cost": {},
+      "effects": [[5, -1, 0, 104, 0.5], [5, -1, 6, 104, 0.5], [5, -1, 22, 104, 0.8], [5, -1, 36, 104, 0.5]],
+      "name": "C-Bonus, Units cost less wood"
+    },
+    "392": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Free Wheel"
+    },
+    "393": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Infantry +5% speed"
+    },
+    "394": {
+      "cost": {},
+      "effects": [],
+      "name": "None"
+    },
+    "395": {
+      "cost": {},
+      "effects": [[5, -1, 53, 100, 0.9], [5, -1, 22, 100, 0.9]],
+      "name": "C-Bonus, Warship cost age2"
+    },
+    "396": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +50% Demo HP"
+    },
+    "397": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Navy attack speed"
+    },
+    "398": {
+      "cost": {
+        "food": 1075,
+        "gold": 475
+      },
+      "effects": [],
+      "name": "Elite Berserk"
+    },
+    "399": {
+      "cost": {},
+      "effects": [],
+      "name": "Berserk"
+    },
+    "4": {
+      "cost": {
+        "food": 750,
+        "gold": 450
+      },
+      "effects": [],
+      "name": "Holcans"
+    },
+    "40": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +5 monk HP"
+    },
+    "400": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Free Hand Cart"
+    },
+    "401": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +15% farmers"
+    },
+    "402": {
+      "cost": {},
+      "effects": [[4, 122, -1, 14, 15], [4, 216, -1, 14, 15], [6, 268, 0, -1, 1.23], [5, 122, -1, 13, 0.813], [5, 216, -1, 13, 0.813]],
+      "name": "C-Bonus, Hunting bonuses"
+    },
+    "403": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, archer range +1"
+    },
+    "404": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Galley +20% fire"
+    },
+    "405": {
+      "cost": {},
+      "effects": [[1, 97, 0, -1, 1]],
+      "name": "C-Bonus, Dominant LOS"
+    },
+    "406": {
+      "cost": {},
+      "effects": [[1, 32, 1, -1, 10]],
+      "name": "C-Bonus, +10 pop"
+    },
+    "408": {
+      "cost": {
+        "gold": 200
+      },
+      "effects": [[1, 183, 0, -1, 1]],
+      "name": "Spies/Treason"
+    },
+    "409": {
+      "cost": {},
+      "effects": [[5, 109, -1, 13, 1.05], [5, 71, -1, 13, 1.1], [5, 141, -1, 13, 1.15], [5, 142, -1, 13, 1.2], [5, 45, -1, 13, 1.05], [5, 133, -1, 13, 1.1], [5, 47, -1, 13, 1.15], [5, 51, -1, 13, 1.2], [5, 1189, -1, 13, 1.2]],
+      "name": "C-Bonus, TC and Dock work rate"
+    },
+    "41": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +5 monk HP"
+    },
+    "416": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Inf +20% HP"
+    },
+    "417": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Bld +20%"
+    },
+    "418": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Bld +30%"
+    },
+    "419": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Bld +40%"
+    },
+    "420": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus"
+    },
+    "421": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus"
+    },
+    "422": {
+      "cost": {},
+      "effects": [[5, -1, 21, 13, 1.0476]],
+      "name": "C-Bonus"
+    },
+    "423": {
+      "cost": {},
+      "effects": [[5, -1, 21, 13, 1.0454]],
+      "name": "C-Bonus"
+    },
+    "424": {
+      "cost": {},
+      "effects": [[5, -1, 21, 13, 1.0434]],
+      "name": "C-Bonus"
+    },
+    "425": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus Chinese TC POP"
+    },
+    "428": {
+      "cost": {
+        "food": 500,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Hussar"
+    },
+    "429": {
+      "cost": {
+        "food": 300,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Halberdier"
+    },
+    "431": {
+      "cost": {},
+      "effects": [],
+      "name": "Jaguar Man"
+    },
+    "432": {
+      "cost": {
+        "food": 1000,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Jaguar Warrior"
+    },
+    "434": {
+      "cost": {
+        "food": 800,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Eagle Warrior"
+    },
+    "435": {
+      "cost": {
+        "food": 150,
+        "gold": 100
+      },
+      "effects": [],
+      "name": "Bloodlines"
+    },
+    "436": {
+      "cost": {
+        "food": 200,
+        "gold": 250
+      },
+      "effects": [],
+      "name": "Parthian Tactics"
+    },
+    "437": {
+      "cost": {
+        "food": 300,
+        "wood": 250
+      },
+      "effects": [],
+      "name": "Thumb Ring"
+    },
+    "438": {
+      "cost": {
+        "food": 0,
+        "gold": 200
+      },
+      "effects": [[1, 193, 0, -1, 1]],
+      "name": "Theocracy"
+    },
+    "439": {
+      "cost": {
+        "food": 0,
+        "gold": 1000
+      },
+      "effects": [[1, 192, 0, -1, 1]],
+      "name": "Heresy"
+    },
+    "440": {
+      "cost": {
+        "food": 400,
+        "gold": 250
+      },
+      "effects": [],
+      "name": "Supremacy"
+    },
+    "441": {
+      "cost": {
+        "food": 0,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Herbal Medicine"
+    },
+    "445": {
+      "cost": {
+        "food": 1100,
+        "gold": 800
+      },
+      "effects": [],
+      "name": "Shinkichon"
+    },
+    "446": {
+      "cost": {},
+      "effects": [],
+      "name": "Huskarl (make avail)"
+    },
+    "447": {
+      "cost": {},
+      "effects": [],
+      "name": "Turtle Ship (make avail)"
+    },
+    "448": {
+      "cost": {
+        "food": 650,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Turtle Ship"
+    },
+    "449": {
+      "cost": {},
+      "effects": [],
+      "name": "War Wagon"
+    },
+    "45": {
+      "cost": {
+        "food": 550,
+        "gold": 750
+      },
+      "effects": [[1, 178, 1, -1, 4], [1, 179, 1, -1, 4]],
+      "name": "Faith"
+    },
+    "450": {
+      "cost": {
+        "gold": 800,
+        "wood": 1000
+      },
+      "effects": [],
+      "name": "Elite War Wagon"
+    },
+    "451": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Archer armor free"
+    },
+    "452": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Light cavalry +1P armor"
+    },
+    "453": {
+      "cost": {},
+      "effects": [[1, 267, 1, -1, 33.3333], [1, 33, 0, -1, 12]],
+      "name": "C-Bonus, Foragers generate wood"
+    },
+    "454": {
+      "cost": {
+        "food": 650,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Counterweights"
+    },
+    "455": {
+      "cost": {
+        "gold": 200,
+        "wood": 400
+      },
+      "effects": [[4, 79, -1, 104, 50], [4, 79, -1, 106, -50], [4, 234, -1, 104, 50], [4, 234, -1, 106, -50], [4, 235, -1, 104, 50], [4, 235, -1, 106, -50], [4, 236, -1, 104, 50], [4, 236, -1, 106, -50], [4, 82, -1, 104, 260], [4, 82, -1, 106, -260]],
+      "name": "Detinets"
+    },
+    "456": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +5 monk HP"
+    },
+    "457": {
+      "cost": {
+        "gold": 600,
+        "wood": 400
+      },
+      "effects": [[5, 12, -1, 13, 2], [5, 20, -1, 13, 2], [5, 132, -1, 13, 2], [5, 498, -1, 13, 2]],
+      "name": "Perfusion"
+    },
+    "458": {
+      "cost": {},
+      "effects": [[5, -1, 36, 100, 0.9]],
+      "name": "C-Bonus, 35% CA"
+    },
+    "459": {
+      "cost": {},
+      "effects": [[5, -1, 36, 100, 0.8889]],
+      "name": "C-Bonus, 40% CA"
+    },
+    "46": {
+      "cost": {
+        "food": 100,
+        "gold": 200
+      },
+      "effects": [[1, 178, 1, -1, 1], [1, 179, 1, -1, 1]],
+      "name": "Devotion"
+    },
+    "460": {
+      "cost": {
+        "food": 400,
+        "gold": 350
+      },
+      "effects": [],
+      "name": "Atlatl"
+    },
+    "461": {
+      "cost": {
+        "gold": 400,
+        "wood": 800
+      },
+      "effects": [],
+      "name": "Warwolf"
+    },
+    "462": {
+      "cost": {
+        "stone": 200,
+        "wood": 400
+      },
+      "effects": [],
+      "name": "Great Wall"
+    },
+    "463": {
+      "cost": {
+        "food": 600,
+        "gold": 450
+      },
+      "effects": [],
+      "name": "Chieftains"
+    },
+    "464": {
+      "cost": {
+        "food": 250,
+        "gold": 300
+      },
+      "effects": [],
+      "name": "Greek Fire"
+    },
+    "466": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus Free War Galley"
+    },
+    "467": {
+      "cost": {},
+      "effects": [],
+      "name": "Genoese Bow (make avail)"
+    },
+    "468": {
+      "cost": {
+        "food": 900,
+        "gold": 750
+      },
+      "effects": [],
+      "name": "Elite Genoese Crossbowman"
+    },
+    "47": {
+      "cost": {
+        "food": 300,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Chemistry"
+    },
+    "471": {
+      "cost": {},
+      "effects": [],
+      "name": "Magyar Huszar (make avail)"
+    },
+    "472": {
+      "cost": {
+        "food": 800,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Elite Magyar Huszar"
+    },
+    "473": {
+      "cost": {},
+      "effects": [[5, 448, -1, 103, 0.85], [5, 546, -1, 103, 0.85], [5, 441, -1, 103, 0.85], [5, 1707, -1, 103, 0.85]],
+      "name": "C-Bonus Lcav Cheaper"
+    },
+    "474": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus Vil Forging"
+    },
+    "475": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus Vil Iron Casting"
+    },
+    "476": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus Vil Blast Furnace"
+    },
+    "477": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus Vil Scale Armor"
+    },
+    "478": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus Vil Chain Armor"
+    },
+    "479": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus Vil Plate Armor"
+    },
+    "48": {
+      "cost": {
+        "food": 200,
+        "gold": 200
+      },
+      "effects": [[5, 17, -1, 13, 1.2], [5, 128, -1, 13, 1.2], [5, 204, -1, 13, 1.2], [5, 846, -1, 13, 1.2], [5, 2149, -1, 13, 1.2]],
+      "name": "Caravan"
+    },
+    "481": {
+      "cost": {
+        "food": 900,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Elephant Archer"
+    },
+    "482": {
+      "cost": {
+        "food": 250,
+        "gold": 200
+      },
+      "effects": [[1, 33, 0, -1, 8]],
+      "name": "Stronghold"
+    },
+    "483": {
+      "cost": {
+        "gold": 200,
+        "wood": 300
+      },
+      "effects": [],
+      "name": "Marauders"
+    },
+    "484": {
+      "cost": {
+        "food": 300,
+        "wood": 300
+      },
+      "effects": [],
+      "name": "Yasama"
+    },
+    "485": {
+      "cost": {
+        "food": 300,
+        "gold": 300
+      },
+      "effects": [],
+      "name": "Hul'che Javelineers"
+    },
+    "486": {
+      "cost": {
+        "food": 300,
+        "wood": 300
+      },
+      "effects": [],
+      "name": "Eupseong"
+    },
+    "487": {
+      "cost": {
+        "gold": 150,
+        "wood": 300
+      },
+      "effects": [],
+      "name": "Nomads"
+    },
+    "488": {
+      "cost": {
+        "food": 400,
+        "gold": 300
+      },
+      "effects": [[4, 4, -1, 105, -45], [4, 24, -1, 105, -45], [4, 492, -1, 105, -45], [4, 4, -1, 104, 25], [4, 24, -1, 104, 25], [4, 492, -1, 104, 25]],
+      "name": "Kamandaran"
+    },
+    "489": {
+      "cost": {
+        "gold": 350,
+        "wood": 400
+      },
+      "effects": [],
+      "name": "Ironclad"
+    },
+    "49": {
+      "cost": {
+        "food": 650,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Bogsveigar"
+    },
+    "491": {
+      "cost": {
+        "food": 350,
+        "gold": 150
+      },
+      "effects": [],
+      "name": "Sipahi"
+    },
+    "492": {
+      "cost": {
+        "food": 100,
+        "gold": 300
+      },
+      "effects": [[1, 176, 1, -1, -1], [1, 177, 1, -1, -1], [1, 180, 1, -1, -5], [1, 181, 1, -1, -5], [1, 182, 1, -1, 5]],
+      "name": "Inquisition"
+    },
+    "493": {
+      "cost": {
+        "gold": 500,
+        "wood": 600
+      },
+      "effects": [[5, 101, -1, 13, 1.4], [5, 86, -1, 13, 1.4], [5, 153, -1, 13, 1.4]],
+      "name": "Chivalry"
+    },
+    "495": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Houses +5 pop"
+    },
+    "496": {
+      "cost": {},
+      "effects": [[5, 83, -1, 100, 0.92], [5, 293, -1, 100, 0.92]],
+      "name": "C-Bonus, Villager cost Age1"
+    },
+    "497": {
+      "cost": {},
+      "effects": [[5, 83, -1, 100, 0.9457], [5, 293, -1, 100, 0.9457]],
+      "name": "C-Bonus, Villager cost Age2"
+    },
+    "498": {
+      "cost": {},
+      "effects": [[5, 83, -1, 100, 0.9425], [5, 293, -1, 100, 0.9425]],
+      "name": "C-Bonus, Villager cost Age3"
+    },
+    "499": {
+      "cost": {
+        "food": 250,
+        "gold": 250
+      },
+      "effects": [[5, 128, -1, 100, 0.5], [5, 204, -1, 100, 0.5], [5, 17, -1, 100, 0.5], [5, 846, -1, 100, 0.5]],
+      "name": "Silk Road"
+    },
+    "5": {
+      "cost": {
+        "food": 750,
+        "gold": 450
+      },
+      "effects": [],
+      "name": "Furor Celtica"
+    },
+    "50": {
+      "cost": {
+        "food": 150,
+        "wood": 175
+      },
+      "effects": [],
+      "name": "Masonry"
+    },
+    "500": {
+      "cost": {},
+      "effects": [[5, 5, -1, 100, 0.8], [5, 36, -1, 100, 0.8], [5, 420, -1, 100, 0.8], [5, 691, -1, 100, 0.8], [5, 1709, -1, 100, 0.8]],
+      "name": "C-Bonus, Gunpowder -20% cheaper"
+    },
+    "501": {
+      "cost": {},
+      "effects": [[5, -1, 53, 100, 0.9412], [5, -1, 22, 100, 0.9412]],
+      "name": "C-Bonus, Warship cost age3"
+    },
+    "502": {
+      "cost": {},
+      "effects": [[5, -1, 53, 100, 0.9412], [5, -1, 22, 100, 0.9412]],
+      "name": "C-Bonus, Warship cost age4"
+    },
+    "503": {
+      "cost": {},
+      "effects": [],
+      "name": "Boyar (make avail)"
+    },
+    "504": {
+      "cost": {
+        "food": 1000,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Elite Boyar"
+    },
+    "505": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Camel Rider attack speed"
+    },
+    "506": {
+      "cost": {
+        "food": 250,
+        "wood": 200
+      },
+      "effects": [[5, 579, -1, 13, 1.1], [5, 581, -1, 13, 1.1], [5, 17, -1, 13, 1.1], [5, 128, -1, 13, 1.1], [5, 204, -1, 13, 1.1], [6, 191, 1, -1, 1.1], [6, 208, 1, -1, 1.1], [6, 245, 1, -1, 1.1], [1, 78, 0, -1, 0.1], [5, 2333, -1, 13, 1.1], [5, 2334, -1, 13, 1.1], [5, 2171, -1, 13, 1.1], [6, 504, -1, -1, 0.9091]],
+      "name": "Grand Trunk Road"
+    },
+    "507": {
+      "cost": {
+        "food": 500,
+        "gold": 650
+      },
+      "effects": [],
+      "name": "Shatagni"
+    },
+    "508": {
+      "cost": {},
+      "effects": [],
+      "name": "Kamayuk (make avail)"
+    },
+    "509": {
+      "cost": {
+        "food": 900,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Kamayuk"
+    },
+    "51": {
+      "cost": {
+        "food": 300,
+        "wood": 200
+      },
+      "effects": [],
+      "name": "Architecture"
+    },
+    "510": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Monks 20% faster"
+    },
+    "511": {
+      "cost": {},
+      "effects": [[5, -1, 13, 100, 0.85], [5, -1, 55, 100, 0.85], [5, 1923, -1, 100, 0.85], [5, 1120, -1, 100, 0.85], [5, 1122, -1, 100, 0.85], [5, 1744, -1, 100, 0.85], [5, 1746, -1, 100, 0.85], [5, 1962, -1, 100, 0.85], [5, 1980, -1, 100, 0.85]],
+      "name": "C-Bonus, Siege Units Cheaper"
+    },
+    "513": {
+      "cost": {
+        "food": 900,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Druzhina"
+    },
+    "514": {
+      "cost": {
+        "food": 200,
+        "gold": 300
+      },
+      "effects": [[0, 869, -1, 105, 0], [0, 871, -1, 105, 0], [0, 869, -1, 103, 80], [0, 871, -1, 103, 80]],
+      "name": "Corvinian Army"
+    },
+    "515": {
+      "cost": {
+        "gold": 400,
+        "wood": 600
+      },
+      "effects": [],
+      "name": "Recurve Bow"
+    },
+    "516": {
+      "cost": {
+        "food": 200,
+        "gold": 300
+      },
+      "effects": [],
+      "name": "Andean Sling"
+    },
+    "517": {
+      "cost": {
+        "food": 600,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Fabric Shields"
+    },
+    "518": {
+      "cost": {},
+      "effects": [],
+      "name": "Caravanserai (make avail)"
+    },
+    "519": {
+      "cost": {},
+      "effects": [[5, -1, 3, 106, 0.85], [5, -1, 52, 106, 0.85], [5, -1, 27, 106, 0.85], [5, -1, 39, 106, 0.85], [5, 109, -1, 106, 1.1765], [5, 618, -1, 106, 1.1765], [5, 619, -1, 106, 1.1765], [5, 620, -1, 106, 1.1765], [5, 621, -1, 106, 1.1765], [5, 71, -1, 106, 1.1765], [5, 614, -1, 106, 1.1765], [5, 615, -1, 106, 1.1765], [5, 616, -1, 106, 1.1765], [5, 617, -1, 106, 1.1765], [5, 141, -1, 106, 1.1765], [5, 481, -1, 106, 1.1765], [5, 482, -1, 106, 1.1765], [5, 483, -1, 106, 1.1765], [5, 484, -1, 106, 1.1765], [5, 142, -1, 106, 1.1765], [5, 611, -1, 106, 1.1765], [5, 612, -1, 106, 1.1765], [5, 613, -1, 106, 1.1765], [5, 597, -1, 106, 1.1765]],
+      "name": "C-Bonus, Building Stone cost"
+    },
+    "52": {
+      "cost": {
+        "food": 1100,
+        "gold": 900
+      },
+      "effects": [],
+      "name": "Rocketry"
+    },
+    "520": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Gunpowder armor"
+    },
+    "521": {
+      "cost": {
+        "food": 1000,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Imperial Camel Rider"
+    },
+    "524": {
+      "cost": {},
+      "effects": [[5, 120, -1, 13, 1.15], [5, 354, -1, 13, 1.15]],
+      "name": "C-Bonus, 15% faster foragers"
+    },
+    "526": {
+      "cost": {
+        "food": 1200,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Savar"
+    },
+    "527": {
+      "cost": {},
+      "effects": [],
+      "name": "[FTT] Disable Paladin"
+    },
+    "53": {
+      "cost": {},
+      "effects": [[5, 4, -1, 100, 0.889], [5, 24, -1, 100, 0.89], [5, 492, -1, 100, 0.89], [5, 763, -1, 100, 0.89], [5, 765, -1, 100, 0.89]],
+      "name": "C-Bonus, -20% archer cost"
+    },
+    "54": {
+      "cost": {
+        "stone": 50,
+        "wood": 200
+      },
+      "effects": [[5, 212, -1, 13, 1.2], [5, 118, -1, 13, 1.2]],
+      "name": "Treadmill Crane"
+    },
+    "55": {
+      "cost": {
+        "food": 100,
+        "wood": 75
+      },
+      "effects": [[5, 581, -1, 13, 1.15], [5, 579, -1, 13, 1.15]],
+      "name": "Gold Mining"
+    },
+    "552": {
+      "cost": {},
+      "effects": [],
+      "name": "Caravanserai (make avail)"
+    },
+    "553": {
+      "cost": {},
+      "effects": [[5, 83, -1, 100, 0.939], [5, 293, -1, 100, 0.939]],
+      "name": "C-Bonus, Villager cost Age4"
+    },
+    "554": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Start w/ 4 villagers"
+    },
+    "559": {
+      "cost": {},
+      "effects": [[5, -1, 0, 105, 0.8], [5, -1, 6, 105, 0.8], [5, -1, 12, 105, 0.8], [5, -1, 13, 105, 0.8], [5, -1, 18, 105, 0.8], [5, -1, 43, 105, 0.8], [5, -1, 19, 105, 0.8], [5, -1, 22, 105, 0.8], [5, -1, 2, 105, 0.8], [5, -1, 36, 105, 0.8], [5, -1, 51, 105, 0.8], [5, -1, 44, 105, 0.8], [5, -1, 54, 105, 0.8], [5, -1, 55, 105, 0.8], [5, -1, 35, 105, 0.8]],
+      "name": "C-Bonus, All units -20% gold"
+    },
+    "56": {
+      "cost": {},
+      "effects": [[5, 4, -1, 100, 0.875], [5, 24, -1, 100, 0.88], [5, 492, -1, 100, 0.88], [5, 763, -1, 100, 0.88], [5, 765, -1, 100, 0.88]],
+      "name": "C-Bonus, -30% archer cost"
+    },
+    "560": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Ships +10% HP"
+    },
+    "561": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, University +80% faste"
+    },
+    "562": {
+      "cost": {},
+      "effects": [],
+      "name": "Organ Gun (make avail)"
+    },
+    "563": {
+      "cost": {
+        "food": 1200,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Organ Gun"
+    },
+    "564": {
+      "cost": {},
+      "effects": [],
+      "name": "Camel Archer (make avail)"
+    },
+    "565": {
+      "cost": {
+        "gold": 500,
+        "wood": 1000
+      },
+      "effects": [],
+      "name": "Elite Camel Archer"
+    },
+    "566": {
+      "cost": {},
+      "effects": [],
+      "name": "Gbeto (make avail)"
+    },
+    "567": {
+      "cost": {
+        "food": 900,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Elite Gbeto"
+    },
+    "568": {
+      "cost": {},
+      "effects": [],
+      "name": "Shotel Warrior (make avail)"
+    },
+    "569": {
+      "cost": {
+        "food": 900,
+        "gold": 450
+      },
+      "effects": [],
+      "name": "Elite Shotel Warrior"
+    },
+    "570": {
+      "cost": {},
+      "effects": [],
+      "name": "Feitoria (make avail)"
+    },
+    "573": {
+      "cost": {
+        "food": 700,
+        "gold": 400
+      },
+      "effects": [],
+      "name": "Arquebus"
+    },
+    "574": {
+      "cost": {
+        "food": 300,
+        "gold": 300
+      },
+      "effects": [],
+      "name": "Royal Heirs"
+    },
+    "575": {
+      "cost": {
+        "food": 1000,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Torsion Engines"
+    },
+    "576": {
+      "cost": {
+        "food": 200,
+        "wood": 300
+      },
+      "effects": [],
+      "name": "Tigui"
+    },
+    "577": {
+      "cost": {
+        "food": 650,
+        "gold": 400
+      },
+      "effects": [],
+      "name": "Farimba"
+    },
+    "578": {
+      "cost": {
+        "food": 250,
+        "gold": 250
+      },
+      "effects": [[1, 33, 0, -1, 52], [15, 82, -1, 13, 1.25]],
+      "name": "Kasbah"
+    },
+    "579": {
+      "cost": {
+        "food": 700,
+        "gold": 300
+      },
+      "effects": [],
+      "name": "Maghrebi Camels"
+    },
+    "58": {
+      "cost": {},
+      "effects": [],
+      "name": "Conquistador (make avail)"
+    },
+    "584": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Villagers 5% faster"
+    },
+    "585": {
+      "cost": {},
+      "effects": [[5, -1, 2, 13, 1.1]],
+      "name": "C-Bonus, Ships +10% faster"
+    },
+    "586": {
+      "cost": {},
+      "effects": [[5, -1, 12, 100, 0.85], [5, -1, 47, 100, 0.85]],
+      "name": "C-Bonus, Stable units -15% che"
+    },
+    "587": {
+      "cost": {},
+      "effects": [[1, 0, 1, -1, 100], [1, 3, 1, -1, 100]],
+      "name": "C-Bonus, +100f, +100g in age2"
+    },
+    "588": {
+      "cost": {},
+      "effects": [[1, 0, 1, -1, 100], [1, 3, 1, -1, 100]],
+      "name": "C-Bonus, +100f, +100g in age3"
+    },
+    "589": {
+      "cost": {},
+      "effects": [[1, 0, 1, -1, 100], [1, 3, 1, -1, 100]],
+      "name": "C-Bonus, +100f, +100g in age4"
+    },
+    "59": {
+      "cost": {
+        "gold": 300,
+        "wood": 550
+      },
+      "effects": [[5, 42, -1, 13, 4]],
+      "name": "Kataparuto"
+    },
+    "590": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Free Pike"
+    },
+    "591": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, inf +1 armor feudal"
+    },
+    "592": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, inf +1 armor castle"
+    },
+    "593": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, inf +1 armor imp"
+    },
+    "594": {
+      "cost": {},
+      "effects": [[1, 276, 1, -1, 10], [1, 33, 0, -1, 11]],
+      "name": "C-Bonus, Gold productivity"
+    },
+    "595": {
+      "cost": {},
+      "effects": [[5, -1, 3, 104, 0.85], [5, -1, 39, 104, 0.85], [5, -1, 52, 104, 0.85], [5, -1, 27, 104, 0.85], [5, 109, -1, 104, 1.1765], [5, 618, -1, 104, 1.1765], [5, 619, -1, 104, 1.1765], [5, 620, -1, 104, 1.1765], [5, 621, -1, 104, 1.1765], [5, 71, -1, 104, 1.1765], [5, 614, -1, 104, 1.1765], [5, 615, -1, 104, 1.1765], [5, 616, -1, 104, 1.1765], [5, 617, -1, 104, 1.1765], [5, 141, -1, 104, 1.1765], [5, 481, -1, 104, 1.1765], [5, 482, -1, 104, 1.1765], [5, 483, -1, 104, 1.1765], [5, 484, -1, 104, 1.1765], [5, 142, -1, 104, 1.1765], [5, 611, -1, 104, 1.1765], [5, 612, -1, 104, 1.1765], [5, 613, -1, 104, 1.1765], [5, 597, -1, 104, 1.1765]],
+      "name": "C-Bonus, buildings cost -15% w"
+    },
+    "596": {
+      "cost": {},
+      "effects": [],
+      "name": "Caravel (make avail)"
+    },
+    "597": {
+      "cost": {
+        "food": 700,
+        "gold": 525
+      },
+      "effects": [],
+      "name": "Elite Caravel"
+    },
+    "598": {
+      "cost": {},
+      "effects": [],
+      "name": "Genitour (make avail)"
+    },
+    "599": {
+      "cost": {
+        "food": 500,
+        "wood": 450
+      },
+      "effects": [],
+      "name": "Elite Genitour"
+    },
+    "6": {
+      "cost": {
+        "gold": 450,
+        "wood": 500
+      },
+      "effects": [],
+      "name": "Drill"
+    },
+    "60": {
+      "cost": {
+        "food": 900,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Elite Conquistador"
+    },
+    "600": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Villagers 10% faster"
+    },
+    "602": {
+      "cost": {
+        "food": 75,
+        "gold": 25
+      },
+      "effects": [],
+      "name": "Arson"
+    },
+    "607": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Archers fire +15% fas"
+    },
+    "608": {
+      "cost": {
+        "food": 250,
+        "wood": 250
+      },
+      "effects": [],
+      "name": "Arrowslits"
+    },
+    "609": {
+      "cost": {},
+      "effects": [],
+      "name": "Chemistry + Torsion"
+    },
+    "61": {
+      "cost": {
+        "food": 800,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Logistica"
+    },
+    "613": {
+      "cost": {},
+      "effects": [[5, -1, 12, 100, 0.9412], [5, -1, 47, 100, 0.9412]],
+      "name": "C-Bonus, Stable units -20% che"
+    },
+    "614": {
+      "cost": {},
+      "effects": [],
+      "name": "Ballista Elephant (make avail)"
+    },
+    "615": {
+      "cost": {
+        "food": 1000,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Ballista Elephant"
+    },
+    "616": {
+      "cost": {},
+      "effects": [],
+      "name": "Karambit Warrior (make avail)"
+    },
+    "617": {
+      "cost": {
+        "food": 900,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Elite Karambit Warrior"
+    },
+    "618": {
+      "cost": {},
+      "effects": [],
+      "name": "Arambai (make avail)"
+    },
+    "619": {
+      "cost": {
+        "food": 1000,
+        "gold": 750
+      },
+      "effects": [],
+      "name": "Elite Arambai"
+    },
+    "62": {
+      "cost": {},
+      "effects": [[1, 33, 0, -1, 26]],
+      "name": "C-Bonus, Cavalry gold"
+    },
+    "620": {
+      "cost": {},
+      "effects": [],
+      "name": "Rattan Archer (make avail)"
+    },
+    "621": {
+      "cost": {
+        "food": 800,
+        "gold": 750
+      },
+      "effects": [],
+      "name": "Elite Rattan Archer"
+    },
+    "622": {
+      "cost": {
+        "gold": 450,
+        "wood": 300
+      },
+      "effects": [],
+      "name": "Tusk Swords"
+    },
+    "623": {
+      "cost": {
+        "food": 700,
+        "gold": 400
+      },
+      "effects": [],
+      "name": "Double Crossbow"
+    },
+    "624": {
+      "cost": {
+        "food": 300,
+        "gold": 300
+      },
+      "effects": [],
+      "name": "Thalassocracy"
+    },
+    "625": {
+      "cost": {
+        "food": 850,
+        "gold": 500
+      },
+      "effects": [[4, 74, -1, 105, -20], [4, 75, -1, 105, -20], [4, 77, -1, 105, -20], [4, 473, -1, 105, -20], [4, 567, -1, 105, -20], [4, 1793, -1, 105, -20], [4, 74, -1, 103, 20], [4, 75, -1, 103, 20], [4, 77, -1, 103, 20], [4, 473, -1, 103, 20], [4, 567, -1, 103, 20], [4, 1793, -1, 103, 20]],
+      "name": "Forced Levy"
+    },
+    "626": {
+      "cost": {
+        "food": 400,
+        "wood": 300
+      },
+      "effects": [],
+      "name": "Howdah"
+    },
+    "627": {
+      "cost": {
+        "food": 300,
+        "gold": 300
+      },
+      "effects": [],
+      "name": "Manipur Cavalry"
+    },
+    "628": {
+      "cost": {
+        "food": 250,
+        "gold": 250
+      },
+      "effects": [],
+      "name": "Chatras"
+    },
+    "629": {
+      "cost": {
+        "food": 550,
+        "wood": 200
+      },
+      "effects": [[1, 266, -1, -1, 1.5], [1, 33, 0, -1, 15]],
+      "name": "Paper Money"
+    },
+    "63": {
+      "cost": {
+        "food": 500,
+        "wood": 350
+      },
+      "effects": [],
+      "name": "Keep"
+    },
+    "630": {
+      "cost": {},
+      "effects": [],
+      "name": "Battle Elephant (make avail)"
+    },
+    "631": {
+      "cost": {
+        "food": 1100,
+        "gold": 700
+      },
+      "effects": [],
+      "name": "Elite Battle Elephant"
+    },
+    "632": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Archers +20% HP"
+    },
+    "633": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, inf +1 attack dark"
+    },
+    "634": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Age up faster"
+    },
+    "635": {
+      "cost": {},
+      "effects": [[5, 199, -1, 100, 0.6667]],
+      "name": "C-Bonus, Fish Trap 33% cheaper"
+    },
+    "637": {
+      "cost": {},
+      "effects": [[1, 88, 0, -1, 2130]],
+      "name": "C-Bonus, 3x food fish traps"
+    },
+    "64": {
+      "cost": {
+        "food": 800,
+        "wood": 400
+      },
+      "effects": [],
+      "name": "Bombard Tower"
+    },
+    "640": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Battle Elephant armor"
+    },
+    "641": {
+      "cost": {},
+      "effects": [],
+      "name": "Imperial Nomads"
+    },
+    "642": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +2% arc HP feudal"
+    },
+    "643": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +2% arc HP castle"
+    },
+    "644": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +2% arc HP imp"
+    },
+    "645": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, free lumberjack upgra"
+    },
+    "646": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, inf +1 attack feudal"
+    },
+    "647": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, inf +1 attack castle"
+    },
+    "648": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, inf +1 attack imp"
+    },
+    "649": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, monastery techs -50% cost"
+    },
+    "65": {
+      "cost": {
+        "food": 100,
+        "wood": 125
+      },
+      "effects": [[5, -1, 21, 13, 1.1], [4, -1, 21, 14, 5]],
+      "name": "Gillnets"
+    },
+    "654": {
+      "cost": {},
+      "effects": [[1, 33, 0, -1, 50], [5, 214, -1, 13, 0.95], [5, 259, -1, 13, 0.95]],
+      "name": "C-Bonus, Instant Farmers"
+    },
+    "655": {
+      "cost": {
+        "gold": 300,
+        "wood": 300
+      },
+      "effects": [],
+      "name": "Imperial Skirmisher"
+    },
+    "657": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Houses garrison"
+    },
+    "66": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +5 monk HP"
+    },
+    "662": {
+      "cost": {},
+      "effects": [[5, 1132, -1, 100, 0.75], [5, 1134, -1, 100, 0.75]],
+      "name": "C-Bonus, Battle Ele 25% cheaper"
+    },
+    "663": {
+      "cost": {},
+      "effects": [[5, 1132, -1, 100, 0.8667], [5, 1134, -1, 100, 0.8667]],
+      "name": "C-Bonus, Battle Ele 35% cheaper"
+    },
+    "664": {
+      "cost": {},
+      "effects": [[4, 87, -1, 104, -75], [4, 10, -1, 104, -75], [4, 14, -1, 104, -75], [4, 101, -1, 104, -75], [4, 86, -1, 104, -75], [4, 153, -1, 104, -75]],
+      "name": "C-Bonus, Cheap Ranges and Stables"
+    },
+    "665": {
+      "cost": {},
+      "effects": [[1, 209, 0, -1, 5]],
+      "name": "Vietnamese Vision"
+    },
+    "67": {
+      "cost": {
+        "food": 150
+      },
+      "effects": [],
+      "name": "Forging"
+    },
+    "672": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Battle Ele 10% faster"
+    },
+    "677": {
+      "cost": {},
+      "effects": [],
+      "name": "Konnik (make avail)"
+    },
+    "678": {
+      "cost": {
+        "food": 1000,
+        "gold": 750
+      },
+      "effects": [],
+      "name": "Elite Konnik"
+    },
+    "679": {
+      "cost": {},
+      "effects": [],
+      "name": "Keshik (make avail)"
+    },
+    "68": {
+      "cost": {
+        "food": 220,
+        "gold": 120
+      },
+      "effects": [],
+      "name": "Iron Casting"
+    },
+    "680": {
+      "cost": {
+        "food": 700,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Elite Keshik"
+    },
+    "681": {
+      "cost": {},
+      "effects": [],
+      "name": "Kipchak (make avail)"
+    },
+    "682": {
+      "cost": {
+        "food": 1100,
+        "wood": 1000
+      },
+      "effects": [],
+      "name": "Elite Kipchak"
+    },
+    "683": {
+      "cost": {},
+      "effects": [],
+      "name": "Leitis (make avail)"
+    },
+    "684": {
+      "cost": {
+        "food": 750,
+        "gold": 750
+      },
+      "effects": [],
+      "name": "Elite Leitis"
+    },
+    "685": {
+      "cost": {
+        "food": 400,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Stirrups"
+    },
+    "686": {
+      "cost": {
+        "food": 900,
+        "gold": 450
+      },
+      "effects": [],
+      "name": "Bagains"
+    },
+    "687": {
+      "cost": {
+        "gold": 300,
+        "wood": 400
+      },
+      "effects": [],
+      "name": "Silk Armor"
+    },
+    "688": {
+      "cost": {
+        "gold": 400,
+        "wood": 500
+      },
+      "effects": [],
+      "name": "Timurid Siegecraft"
+    },
+    "689": {
+      "cost": {
+        "food": 200,
+        "wood": 300
+      },
+      "effects": [[5, 448, -1, 101, 0.5], [5, 546, -1, 101, 0.5], [5, 441, -1, 101, 0.5], [5, 1707, -1, 101, 0.5], [5, 39, -1, 101, 0.5], [5, 474, -1, 101, 0.5], [5, 1370, -1, 101, 0.5], [5, 1372, -1, 101, 0.5]],
+      "name": "Steppe Husbandry"
+    },
+    "69": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +2 vs Animals"
+    },
+    "690": {
+      "cost": {
+        "food": 650,
+        "gold": 400
+      },
+      "effects": [[1, 33, 0, -1, 53]],
+      "name": "Cuman Mercenaries"
+    },
+    "691": {
+      "cost": {
+        "food": 250,
+        "gold": 250
+      },
+      "effects": [],
+      "name": "Hill Forts"
+    },
+    "692": {
+      "cost": {
+        "food": 500,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Tower Shields"
+    },
+    "693": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Free Militia upgrades"
+    },
+    "694": {
+      "cost": {},
+      "effects": [[5, 109, -1, 106, 0.5], [5, 618, -1, 106, 0.5], [5, 619, -1, 106, 0.5], [5, 620, -1, 106, 0.5], [5, 621, -1, 106, 0.5], [5, 71, -1, 106, 0.5], [5, 614, -1, 106, 0.5], [5, 615, -1, 106, 0.5], [5, 616, -1, 106, 0.5], [5, 617, -1, 106, 0.5], [5, 141, -1, 106, 0.5], [5, 481, -1, 106, 0.5], [5, 482, -1, 106, 0.5], [5, 483, -1, 106, 0.5], [5, 484, -1, 106, 0.5], [5, 142, -1, 106, 0.5], [5, 611, -1, 106, 0.5], [5, 612, -1, 106, 0.5], [5, 613, -1, 106, 0.5], [5, 597, -1, 106, 0.5]],
+      "name": "C-Bonus, TC Cost 1/2 Stone"
+    },
+    "695": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Enable Krepost"
+    },
+    "696": {
+      "cost": {},
+      "effects": [[1, 211, 1, -1, 0.25], [1, 212, 1, -1, 0]],
+      "name": "C-Bonus, Elevation Bonus"
+    },
+    "697": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +100 food per TC"
+    },
+    "698": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Free Parthian Tactics"
+    },
+    "699": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Relic +1 cav attack 1"
+    },
+    "7": {
+      "cost": {
+        "gold": 300,
+        "wood": 600
+      },
+      "effects": [],
+      "name": "Citadels"
+    },
+    "70": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, start with eagle"
+    },
+    "700": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Relic +1 cav attack 2"
+    },
+    "701": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Relic +1 cav attack 3"
+    },
+    "702": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Relic +1 cav attack 4"
+    },
+    "703": {
+      "cost": {},
+      "effects": [],
+      "name": "Flaming Camel (make avail)"
+    },
+    "704": {
+      "cost": {},
+      "effects": [[6, 216, 0, -1, 1.57], [5, 590, -1, 13, 0.637], [5, 592, -1, 13, 0.637], [5, 1891, -1, 13, 0.637], [5, 1892, -1, 13, 0.637]],
+      "name": "C-Bonus, Sheep +50% food"
+    },
+    "706": {
+      "cost": {},
+      "effects": [],
+      "name": "Upgrade Rams in Castle"
+    },
+    "709": {
+      "cost": {},
+      "effects": [[1, 218, -1, -1, 1]],
+      "name": "C-Bonus, Feudal TC"
+    },
+    "710": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Skirms Pikes 10% faster"
+    },
+    "711": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Cavalry +5% speed Age2"
+    },
+    "715": {
+      "cost": {
+        "food": 600,
+        "gold": 550
+      },
+      "effects": [],
+      "name": "Elite Steppe Lancer"
+    },
+    "721": {
+      "cost": {},
+      "effects": [],
+      "name": "Slavic team bonus"
+    },
+    "723": {
+      "cost": {},
+      "effects": [[5, 621, -1, 101, 1.8], [5, 617, -1, 101, 1.8], [5, 484, -1, 101, 1.8], [5, 597, -1, 101, 1.8]],
+      "name": "Change TC constr time1"
+    },
+    "724": {
+      "cost": {},
+      "effects": [[5, 621, -1, 101, 0.5556], [5, 617, -1, 101, 0.5556], [5, 484, -1, 101, 0.5556], [5, 597, -1, 101, 0.5556]],
+      "name": "Change TC constr time2"
+    },
+    "727": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Cavalry +5% speed Age3"
+    },
+    "728": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Cavalry +5% speed Age4"
+    },
+    "731": {
+      "cost": {},
+      "effects": [[5, -1, 6, 100, 0.9375]],
+      "name": "C-Bonus, Infantry Cost -20%"
+    },
+    "732": {
+      "cost": {},
+      "effects": [[5, -1, 6, 100, 0.9465]],
+      "name": "C-Bonus, Infantry Cost -25%"
+    },
+    "733": {
+      "cost": {},
+      "effects": [[5, -1, 6, 100, 0.9286]],
+      "name": "C-Bonus, Infantry Cost -30%"
+    },
+    "74": {
+      "cost": {
+        "food": 100
+      },
+      "effects": [],
+      "name": "Scale Mail Armor"
+    },
+    "75": {
+      "cost": {
+        "food": 275,
+        "gold": 225
+      },
+      "effects": [],
+      "name": "Blast Furnace"
+    },
+    "750": {
+      "cost": {},
+      "effects": [],
+      "name": "Coustillier (make avail)"
+    },
+    "751": {
+      "cost": {
+        "food": 1000,
+        "gold": 800
+      },
+      "effects": [],
+      "name": "Elite Coustillier"
+    },
+    "752": {
+      "cost": {},
+      "effects": [],
+      "name": "Serjeant (make avail)"
+    },
+    "753": {
+      "cost": {
+        "food": 800,
+        "gold": 675
+      },
+      "effects": [],
+      "name": "Elite Serjeant"
+    },
+    "754": {
+      "cost": {
+        "food": 400,
+        "gold": 300
+      },
+      "effects": [[1, 236, -1, -1, 2], [1, 33, 0, -1, 14]],
+      "name": "Burgundian Vineyards"
+    },
+    "755": {
+      "cost": {
+        "food": 200,
+        "gold": 150
+      },
+      "effects": [[1, 33, 0, -1, 55]],
+      "name": "Flemish Revolution"
+    },
+    "756": {
+      "cost": {
+        "food": 400,
+        "gold": 300
+      },
+      "effects": [[1, 33, 0, -1, 54], [1, 234, 0, -1, 5], [1, 178, 1, -1, 4], [1, 179, 1, -1, 4]],
+      "name": "First Crusade"
+    },
+    "757": {
+      "cost": {
+        "food": 700,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Hauberk"
+    },
+    "76": {
+      "cost": {
+        "food": 200,
+        "gold": 100
+      },
+      "effects": [],
+      "name": "Chain Mail Armor"
+    },
+    "769": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Gunpowder units +25% attack"
+    },
+    "77": {
+      "cost": {
+        "food": 300,
+        "gold": 150
+      },
+      "effects": [],
+      "name": "Plate Mail Armor"
+    },
+    "770": {
+      "cost": {},
+      "effects": [[5, 82, -1, 101, 0.6667], [5, 621, -1, 101, 0.5], [5, 617, -1, 101, 0.5], [5, 484, -1, 101, 0.5], [5, 597, -1, 101, 0.5], [5, -1, 27, 101, 0.6667], [5, -1, 39, 101, 0.6667], [5, -1, 52, 101, 0.6667]],
+      "name": "C-Bonus, Fast Castle and TC"
+    },
+    "771": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Bonus damage resistance"
+    },
+    "772": {
+      "cost": {},
+      "effects": [[6, 69, -1, -1, 2.25]],
+      "name": "C-Bonus, Farms extra food"
+    },
+    "773": {
+      "cost": {},
+      "effects": [],
+      "name": "Flemish Militia (make avail)"
+    },
+    "775": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Enable Donjon"
+    },
+    "778": {
+      "cost": {},
+      "effects": [],
+      "name": "Obuch (make avail)"
+    },
+    "779": {
+      "cost": {
+        "food": 800,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Elite Obuch"
+    },
+    "780": {
+      "cost": {},
+      "effects": [],
+      "name": "Hussite Wagon (make avail)"
+    },
+    "781": {
+      "cost": {
+        "gold": 600,
+        "wood": 800
+      },
+      "effects": [],
+      "name": "Elite Hussite Wagon"
+    },
+    "782": {
+      "cost": {
+        "food": 500,
+        "gold": 300
+      },
+      "effects": [[5, 38, -1, 105, 0.4], [5, 283, -1, 105, 0.4], [5, 569, -1, 105, 0.4], [5, 1813, -1, 105, 0.4]],
+      "name": "Szlachta Privileges"
+    },
+    "783": {
+      "cost": {
+        "food": 750,
+        "gold": 550
+      },
+      "effects": [],
+      "name": "Lechitic Legacy"
+    },
+    "784": {
+      "cost": {
+        "food": 300,
+        "gold": 300
+      },
+      "effects": [],
+      "name": "Wagenburg Tactics"
+    },
+    "785": {
+      "cost": {
+        "food": 500,
+        "gold": 450
+      },
+      "effects": [[0, 125, -1, 105, 0], [0, 125, -1, 103, 100]],
+      "name": "Hussite Reforms"
+    },
+    "786": {
+      "cost": {
+        "food": 600,
+        "gold": 800
+      },
+      "effects": [],
+      "name": "Winged Hussar"
+    },
+    "787": {
+      "cost": {
+        "food": 1100,
+        "gold": 800
+      },
+      "effects": [],
+      "name": "Houfnice"
+    },
+    "788": {
+      "cost": {},
+      "effects": [],
+      "name": "Winged Hussar (Lithuanians)"
+    },
+    "789": {
+      "cost": {},
+      "effects": [],
+      "name": "Winged Hussar (Poles)"
+    },
+    "790": {
+      "cost": {
+        "food": 1
+      },
+      "effects": [],
+      "name": "Winged Hussar (L. post-imperial)"
+    },
+    "791": {
+      "cost": {
+        "food": 1
+      },
+      "effects": [],
+      "name": "Winged Hussar (P. post-imperial)"
+    },
+    "792": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Villager regeneration"
+    },
+    "793": {
+      "cost": {},
+      "effects": [[1, 237, 0, 36, 0.1], [1, 238, 0, -1, 0], [1, 239, 0, -1, 68]],
+      "name": "Folwark"
+    },
+    "794": {
+      "cost": {},
+      "effects": [],
+      "name": "Folwark Age2 upgrade"
+    },
+    "795": {
+      "cost": {},
+      "effects": [],
+      "name": "Folwark Age3 upgrade"
+    },
+    "796": {
+      "cost": {},
+      "effects": [],
+      "name": "Folwark Age4 upgrade"
+    },
+    "8": {
+      "cost": {
+        "food": 75
+      },
+      "effects": [],
+      "name": "Town Watch"
+    },
+    "80": {
+      "cost": {
+        "food": 350,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Plate Barding Armor"
+    },
+    "802": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Bonus damage increase"
+    },
+    "803": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Villager Sanctity"
+    },
+    "804": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Villager Fervor"
+    },
+    "805": {
+      "cost": {},
+      "effects": [[1, 241, -1, -1, 33.3333], [1, 33, 0, -1, 13]],
+      "name": "C-Bonus, Stone Miners generate gold"
+    },
+    "808": {
+      "cost": {},
+      "effects": [[4, 103, -1, 104, -100], [4, 105, -1, 104, -100], [4, 18, -1, 104, -100], [4, 19, -1, 104, -100], [4, 209, -1, 104, -100], [4, 210, -1, 104, -100]],
+      "name": "C-Bonus, Cheap buildings"
+    },
+    "809": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Villager regeneration age2"
+    },
+    "81": {
+      "cost": {
+        "food": 150
+      },
+      "effects": [],
+      "name": "Scale Barding Armor"
+    },
+    "810": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Villager regeneration age3"
+    },
+    "811": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Villager regeneration age4"
+    },
+    "82": {
+      "cost": {
+        "food": 250,
+        "gold": 150
+      },
+      "effects": [],
+      "name": "Chain Barding Armor"
+    },
+    "825": {
+      "cost": {},
+      "effects": [],
+      "name": "Urumi Swordsman (make avail)"
+    },
+    "826": {
+      "cost": {
+        "food": 900,
+        "gold": 450
+      },
+      "effects": [],
+      "name": "Elite Urumi Swordsman"
+    },
+    "827": {
+      "cost": {},
+      "effects": [],
+      "name": "Ratha (make avail)"
+    },
+    "828": {
+      "cost": {
+        "food": 800,
+        "wood": 800
+      },
+      "effects": [],
+      "name": "Elite Ratha"
+    },
+    "829": {
+      "cost": {},
+      "effects": [],
+      "name": "Chakram Thrower (make avail)"
+    },
+    "830": {
+      "cost": {
+        "food": 1000,
+        "gold": 650
+      },
+      "effects": [],
+      "name": "Elite Chakram Thrower"
+    },
+    "831": {
+      "cost": {
+        "food": 300,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Medical Corps"
+    },
+    "832": {
+      "cost": {
+        "food": 650,
+        "gold": 550
+      },
+      "effects": [],
+      "name": "Wootz Steel"
+    },
+    "833": {
+      "cost": {
+        "gold": 275,
+        "wood": 375
+      },
+      "effects": [],
+      "name": "Paiks"
+    },
+    "834": {
+      "cost": {
+        "gold": 650,
+        "wood": 800
+      },
+      "effects": [],
+      "name": "Mahayana"
+    },
+    "835": {
+      "cost": {
+        "food": 500,
+        "gold": 450
+      },
+      "effects": [[5, -1, 0, 103, 0.75], [5, -1, 35, 103, 0.75], [5, -1, 6, 103, 0.75], [5, -1, 36, 103, 0.75], [5, -1, 47, 103, 0.75], [5, -1, 12, 103, 0.75], [5, -1, 44, 103, 0.75], [5, -1, 23, 103, 0.75]],
+      "name": "Kshatriyas"
+    },
+    "836": {
+      "cost": {
+        "food": 800,
+        "gold": 700
+      },
+      "effects": [],
+      "name": "Frontier Guards"
+    },
+    "838": {
+      "cost": {
+        "food": 850
+      },
+      "effects": [],
+      "name": "Siege Elephant"
+    },
+    "839": {
+      "cost": {},
+      "effects": [],
+      "name": "Ghulam (make avail)"
+    },
+    "84": {
+      "cost": {},
+      "effects": [],
+      "name": "Missionary (avail)"
+    },
+    "840": {
+      "cost": {
+        "food": 950,
+        "gold": 575
+      },
+      "effects": [],
+      "name": "Elite Ghulam"
+    },
+    "841": {
+      "cost": {},
+      "effects": [],
+      "name": "Thirisadai (make avail)"
+    },
+    "842": {
+      "cost": {},
+      "effects": [],
+      "name": "Shrivamsha Rider (make avail)"
+    },
+    "843": {
+      "cost": {
+        "food": 850,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Elite Shrivamsha Rider"
+    },
+    "844": {
+      "cost": {},
+      "effects": [[4, -1, 21, 14, 15], [4, 56, -1, 14, 15], [4, 57, -1, 14, 15], [4, 2333, -1, 14, 15], [4, 2334, -1, 14, 15]],
+      "name": "C-Bonus, Fish carry"
+    },
+    "845": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Skirm and EA faster attack"
+    },
+    "846": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Elephant resistance"
+    },
+    "847": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 0]],
+      "name": "C-Bonus, Villagers in age2"
+    },
+    "848": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 0]],
+      "name": "C-Bonus, Villagers in age3"
+    },
+    "849": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 0]],
+      "name": "C-Bonus, Villagers in age4"
+    },
+    "850": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Ships regenerate"
+    },
+    "851": {
+      "cost": {},
+      "effects": [[1, 1, 1, -1, 200]],
+      "name": "C-Bonus, +200w in age2"
+    },
+    "852": {
+      "cost": {},
+      "effects": [[1, 1, 1, -1, 200]],
+      "name": "C-Bonus, +200w in age3"
+    },
+    "853": {
+      "cost": {},
+      "effects": [[1, 1, 1, -1, 200]],
+      "name": "C-Bonus, +200w in age4"
+    },
+    "854": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +20% Cav bonus damage"
+    },
+    "856": {
+      "cost": {},
+      "effects": [[1, 254, 0, -1, 15]],
+      "name": "C-Bonus, Herdables garrison"
+    },
+    "857": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Start w/ 2 bushes"
+    },
+    "859": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +30% Cav bonus damage"
+    },
+    "867": {
+      "cost": {},
+      "effects": [[6, 266, -1, -1, 1.2]],
+      "name": "Paper Money + Double-Bit Axe"
+    },
+    "868": {
+      "cost": {},
+      "effects": [[6, 266, -1, -1, 1.2]],
+      "name": "Paper Money + Bow Saw"
+    },
+    "869": {
+      "cost": {},
+      "effects": [[6, 266, -1, -1, 1.1]],
+      "name": "Paper Money + Two-Man Saw"
+    },
+    "870": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Monk armor"
+    },
+    "871": {
+      "cost": {},
+      "effects": [[1, 0, 1, -1, 100], [1, 3, 1, -1, 100]],
+      "name": "C-Bonus, +100f, +100g GS"
+    },
+    "872": {
+      "cost": {},
+      "effects": [[1, 1, 1, -1, 200]],
+      "name": "C-Bonus, +200w GS"
+    },
+    "873": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 0]],
+      "name": "C-Bonus, +2vill GS"
+    },
+    "874": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, +40% Cav bonus damage"
+    },
+    "875": {
+      "cost": {
+        "food": 50,
+        "gold": 100
+      },
+      "effects": [],
+      "name": "Gambesons"
+    },
+    "876": {
+      "cost": {},
+      "effects": [[5, -1, 13, 104, 0.6667], [5, -1, 51, 104, 0.6667], [5, -1, 54, 104, 0.6667], [5, -1, 55, 104, 0.6667]],
+      "name": "C-Bonus, Siege wood discount"
+    },
+    "877": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Cavalry vs Skirm"
+    },
+    "881": {
+      "cost": {},
+      "effects": [],
+      "name": "Centurion (make avail)"
+    },
+    "882": {
+      "cost": {
+        "food": 1100,
+        "gold": 900
+      },
+      "effects": [],
+      "name": "Elite Centurion"
+    },
+    "883": {
+      "cost": {
+        "gold": 300,
+        "wood": 400
+      },
+      "effects": [],
+      "name": "Ballistas"
+    },
+    "884": {
+      "cost": {
+        "food": 700,
+        "gold": 800
+      },
+      "effects": [[5, 38, -1, 101, 0.6667], [5, 283, -1, 101, 0.6667], [5, 569, -1, 101, 0.6667], [5, 1813, -1, 101, 0.6667], [5, 74, -1, 101, 0.6667], [5, 75, -1, 101, 0.6667], [5, 77, -1, 101, 0.6667], [5, 473, -1, 101, 0.6667], [5, 567, -1, 101, 0.6667], [5, 1793, -1, 101, 0.6667], [5, 1790, -1, 101, 0.6667], [5, 1792, -1, 101, 0.6667]],
+      "name": "Comitatenses"
+    },
+    "885": {
+      "cost": {
+        "food": 800,
+        "gold": 400
+      },
+      "effects": [],
+      "name": "Legionary"
+    },
+    "887": {
+      "cost": {},
+      "effects": [[5, -1, 4, 13, 1.05], [5, 214, -1, 13, 1.0381], [5, 259, -1, 13, 1.0381], [5, 50, -1, 13, 1.05], [5, 1187, -1, 13, 1.05]],
+      "name": "C-Bonus, Villagers work faster"
+    },
+    "888": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Navy armor"
+    },
+    "889": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Double Scale Mail"
+    },
+    "890": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Double Chain Mail"
+    },
+    "891": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Double Plate Mail"
+    },
+    "892": {
+      "cost": {},
+      "effects": [[5, 279, -1, 105, 0.5], [5, 542, -1, 105, 0.5]],
+      "name": "C-Bonus, Cheaper scorpions"
+    },
+    "895": {
+      "cost": {},
+      "effects": [],
+      "name": "[FTT] Disable militia upgrades"
+    },
+    "898": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Infantry +10% speed"
+    },
+    "899": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Infantry +15% speed"
+    },
+    "900": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Infantry +20% speed"
+    },
+    "901": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Archers +1/+1 armor"
+    },
+    "902": {
+      "cost": {
+        "food": 650,
+        "gold": 500
+      },
+      "effects": [],
+      "name": "Pirotechnia"
+    },
+    "904": {
+      "cost": {},
+      "effects": [],
+      "name": "Carrack"
+    },
+    "905": {
+      "cost": {
+        "gold": 75,
+        "wood": 25
+      },
+      "effects": [],
+      "name": "Demolition Ship"
+    },
+    "906": {
+      "cost": {
+        "food": 50,
+        "wood": 100
+      },
+      "effects": [[5, -1, 21, 13, 1.1], [4, -1, 21, 14, 5]],
+      "name": "Fishing Lines"
+    },
+    "907": {
+      "cost": {
+        "food": 350,
+        "wood": 200
+      },
+      "effects": [[5, -1, 2, 13, 1.1]],
+      "name": "Carvel Hull"
+    },
+    "908": {
+      "cost": {
+        "food": 150,
+        "wood": 100
+      },
+      "effects": [[5, -1, 2, 13, 1.1]],
+      "name": "Clinker Construction"
+    },
+    "909": {
+      "cost": {
+        "food": 100,
+        "gold": 175
+      },
+      "effects": [],
+      "name": "Siphons"
+    },
+    "910": {
+      "cost": {
+        "food": 200,
+        "gold": 325
+      },
+      "effects": [],
+      "name": "Incendiaries"
+    },
+    "917": {
+      "cost": {},
+      "effects": [],
+      "name": "Composite Bowman (make avail)"
+    },
+    "918": {
+      "cost": {
+        "gold": 500,
+        "wood": 600
+      },
+      "effects": [],
+      "name": "Elite Composite Bowman"
+    },
+    "919": {
+      "cost": {},
+      "effects": [],
+      "name": "Monaspa (make avail)"
+    },
+    "920": {
+      "cost": {
+        "food": 1000,
+        "gold": 700
+      },
+      "effects": [],
+      "name": "Elite Monaspa"
+    },
+    "921": {
+      "cost": {
+        "food": 550,
+        "gold": 400
+      },
+      "effects": [[5, 1811, -1, 13, 2], [5, 1826, -1, 13, 2], [5, 1827, -1, 13, 2]],
+      "name": "Fereters"
+    },
+    "922": {
+      "cost": {
+        "gold": 300,
+        "wood": 350
+      },
+      "effects": [],
+      "name": "Cilician Fleet"
+    },
+    "923": {
+      "cost": {
+        "food": 300,
+        "gold": 200
+      },
+      "effects": [],
+      "name": "Svan Towers"
+    },
+    "924": {
+      "cost": {
+        "food": 550,
+        "gold": 250
+      },
+      "effects": [],
+      "name": "Aznauri Cavalry"
+    },
+    "925": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Start w/ mule cart"
+    },
+    "926": {
+      "cost": {},
+      "effects": [[1, 272, 1, -1, 0], [1, 273, 1, -1, -0.15]],
+      "name": "C-Bonus, Elevation Bonus Defense"
+    },
+    "93": {
+      "cost": {
+        "gold": 175,
+        "wood": 300
+      },
+      "effects": [],
+      "name": "Ballistics"
+    },
+    "930": {
+      "cost": {},
+      "effects": [],
+      "name": "Fortified Church (Georgians)"
+    },
+    "932": {
+      "cost": {},
+      "effects": [],
+      "name": "Mule Cart (make avail)"
+    },
+    "934": {
+      "cost": {},
+      "effects": [[1, 33, 0, -1, 9]],
+      "name": "C-Bonus, Fortified Church area effect"
+    },
+    "937": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Cavalry regeneration age2"
+    },
+    "938": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Cavalry regeneration age3"
+    },
+    "939": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Cavalry regeneration age4"
+    },
+    "940": {
+      "cost": {},
+      "effects": [],
+      "name": "Mule Cart (make avail)"
+    },
+    "941": {
+      "cost": {},
+      "effects": [],
+      "name": "Fortified Church (Armenians)"
+    },
+    "948": {
+      "cost": {},
+      "effects": [],
+      "name": "Warrior Priest (make avail)"
+    },
+    "949": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1]],
+      "name": "C-Bonus, Free Relic"
+    },
+    "95": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus: free Hussars"
+    },
+    "957": {
+      "cost": {},
+      "effects": [[1, 234, 0, -1, 1], [1, 283, 0, -1, 1], [1, 283, 0, -1, 0]],
+      "name": "C-Bonus, Free Relic2"
+    },
+    "958": {
+      "cost": {},
+      "effects": [[5, 1808, -1, 100, 0.75]],
+      "name": "C-Bonus, Cheaper Mule Cart"
+    },
+    "959": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Navy +1 projectile"
+    },
+    "96": {
+      "cost": {
+        "food": 300
+      },
+      "effects": [],
+      "name": "Capped Ram"
+    },
+    "960": {
+      "cost": {},
+      "effects": [[5, 218, -1, 13, 1.0667], [5, 123, -1, 13, 1.0667]],
+      "name": "C-Bonus, +% Double-Bit Axe"
+    },
+    "961": {
+      "cost": {},
+      "effects": [[5, 218, -1, 13, 1.0667], [5, 123, -1, 13, 1.0667]],
+      "name": "C-Bonus, +% Bow Saw"
+    },
+    "962": {
+      "cost": {},
+      "effects": [[5, 218, -1, 13, 1.0364], [5, 123, -1, 13, 1.0364]],
+      "name": "C-Bonus, +% Two-Man Saw"
+    },
+    "963": {
+      "cost": {},
+      "effects": [[5, 581, -1, 13, 1.0522], [5, 579, -1, 13, 1.0522]],
+      "name": "C-Bonus, +% Gold Mining"
+    },
+    "964": {
+      "cost": {},
+      "effects": [[5, 581, -1, 13, 1.0522], [5, 579, -1, 13, 1.0522]],
+      "name": "C-Bonus, +% Gold Shaft Mining"
+    },
+    "965": {
+      "cost": {},
+      "effects": [[5, 124, -1, 13, 1.0522], [5, 220, -1, 13, 1.0522]],
+      "name": "C-Bonus, +% Stone Mining"
+    },
+    "966": {
+      "cost": {},
+      "effects": [[5, 124, -1, 13, 1.0522], [5, 220, -1, 13, 1.0522]],
+      "name": "C-Bonus, +% Stone Shaft Mining"
+    },
+    "98": {
+      "cost": {
+        "gold": 130,
+        "wood": 230
+      },
+      "effects": [],
+      "name": "Elite Skirmisher"
+    },
+    "980": {
+      "cost": {
+        "gold": 600,
+        "wood": 800
+      },
+      "effects": [],
+      "name": "Heavy Rocket Cart"
+    },
+    "982": {
+      "cost": {
+        "food": 750,
+        "gold": 400
+      },
+      "effects": [],
+      "name": "Elite Fire Lancer"
+    },
+    "983": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Fire Lancer/Ship speed Castle"
+    },
+    "984": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Fire Lancer/Ship speed Imp"
+    },
+    "990": {
+      "cost": {},
+      "effects": [],
+      "name": "Iron Pagoda (make avail)"
+    },
+    "991": {
+      "cost": {
+        "food": 950,
+        "gold": 550
+      },
+      "effects": [],
+      "name": "Elite Iron Pagoda"
+    },
+    "992": {
+      "cost": {},
+      "effects": [],
+      "name": "Grenadier (make avail)"
+    },
+    "993": {
+      "cost": {},
+      "effects": [[1, 292, 0, -1, 1]],
+      "name": "C-Bonus, Animals don't decay"
+    },
+    "994": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, cav & Fire Lancer +25% attack"
+    },
+    "995": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, SIege and Defensive techs"
+    },
+    "996": {
+      "cost": {
+        "food": 350,
+        "wood": 250
+      },
+      "effects": [],
+      "name": "Fortified Bastions"
+    },
+    "997": {
+      "cost": {
+        "food": 900,
+        "gold": 600
+      },
+      "effects": [],
+      "name": "Thunderclap Bombs"
+    },
+    "998": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Double Forging"
+    },
+    "999": {
+      "cost": {},
+      "effects": [],
+      "name": "C-Bonus, Double Iron Casting"
+    }
+  },
+  "units": {
+    "1001": {
+      "cost": {
+        "gold": 70,
+        "wood": 80
+      },
+      "name": "Organ Gun"
+    },
+    "1003": {
+      "cost": {
+        "gold": 70,
+        "wood": 80
+      },
+      "name": "Elite Organ Gun"
+    },
+    "1004": {
+      "cost": {
+        "gold": 43,
+        "wood": 90
+      },
+      "name": "Caravel"
+    },
+    "1006": {
+      "cost": {
+        "gold": 43,
+        "wood": 90
+      },
+      "name": "Elite Caravel"
+    },
+    "1007": {
+      "cost": {
+        "gold": 60,
+        "wood": 50
+      },
+      "name": "Camel Archer"
+    },
+    "1009": {
+      "cost": {
+        "gold": 60,
+        "wood": 50
+      },
+      "name": "Elite Camel Archer"
+    },
+    "101": {
+      "cost": {
+        "wood": 175
+      },
+      "name": "Stable"
+    },
+    "1010": {
+      "cost": {
+        "food": 40,
+        "wood": 35
+      },
+      "name": "Genitour"
+    },
+    "1012": {
+      "cost": {
+        "food": 40,
+        "wood": 35
+      },
+      "name": "Elite Genitour"
+    },
+    "1013": {
+      "cost": {
+        "food": 50,
+        "gold": 40
+      },
+      "name": "Gbeto"
+    },
+    "1015": {
+      "cost": {
+        "food": 50,
+        "gold": 40
+      },
+      "name": "Elite Gbeto"
+    },
+    "1016": {
+      "cost": {
+        "food": 50,
+        "gold": 30
+      },
+      "name": "Shotel Warrior"
+    },
+    "1018": {
+      "cost": {
+        "food": 50,
+        "gold": 30
+      },
+      "name": "Elite Shotel Warrior"
+    },
+    "1021": {
+      "cost": {
+        "gold": 350,
+        "stone": 300
+      },
+      "name": "Feitoria"
+    },
+    "103": {
+      "cost": {
+        "wood": 150
+      },
+      "name": "Blacksmith"
+    },
+    "104": {
+      "cost": {
+        "wood": 175
+      },
+      "name": "Monastery"
+    },
+    "109": {
+      "cost": {
+        "stone": 100,
+        "wood": 275
+      },
+      "name": "Town Center"
+    },
+    "11": {
+      "cost": {
+        "gold": 65,
+        "wood": 55
+      },
+      "name": "Mangudai"
+    },
+    "1103": {
+      "cost": {
+        "gold": 45,
+        "wood": 75
+      },
+      "name": "Fire Galley"
+    },
+    "1104": {
+      "cost": {
+        "gold": 80,
+        "wood": 45
+      },
+      "name": "Demolition Raft"
+    },
+    "1105": {
+      "cost": {
+        "gold": 120,
+        "wood": 100
+      },
+      "name": "Siege Tower"
+    },
+    "1120": {
+      "cost": {
+        "food": 100,
+        "gold": 80
+      },
+      "name": "Ballista Elephant"
+    },
+    "1122": {
+      "cost": {
+        "food": 100,
+        "gold": 80
+      },
+      "name": "Elite Ballista Elephant"
+    },
+    "1123": {
+      "cost": {
+        "food": 25,
+        "gold": 15
+      },
+      "name": "Karambit Warrior"
+    },
+    "1125": {
+      "cost": {
+        "food": 25,
+        "gold": 15
+      },
+      "name": "Elite Karambit Warrior"
+    },
+    "1126": {
+      "cost": {
+        "gold": 60,
+        "wood": 75
+      },
+      "name": "Arambai"
+    },
+    "1128": {
+      "cost": {
+        "gold": 60,
+        "wood": 75
+      },
+      "name": "Elite Arambai"
+    },
+    "1129": {
+      "cost": {
+        "gold": 45,
+        "wood": 50
+      },
+      "name": "Rattan Archer"
+    },
+    "1131": {
+      "cost": {
+        "gold": 45,
+        "wood": 50
+      },
+      "name": "Elite Rattan Archer"
+    },
+    "1132": {
+      "cost": {
+        "food": 100,
+        "gold": 70
+      },
+      "name": "Battle Elephant"
+    },
+    "1134": {
+      "cost": {
+        "food": 100,
+        "gold": 70
+      },
+      "name": "Elite Battle Elephant"
+    },
+    "1155": {
+      "cost": {
+        "food": 25,
+        "wood": 35
+      },
+      "name": "Imperial Skirmisher"
+    },
+    "117": {
+      "cost": {
+        "stone": 5
+      },
+      "name": "Stone Wall"
+    },
+    "1189": {
+      "cost": {
+        "wood": 150
+      },
+      "name": "Harbor"
+    },
+    "12": {
+      "cost": {
+        "wood": 175
+      },
+      "name": "Barracks"
+    },
+    "1225": {
+      "cost": {
+        "food": 60,
+        "gold": 70
+      },
+      "name": "Konnik"
+    },
+    "1227": {
+      "cost": {
+        "food": 60,
+        "gold": 70
+      },
+      "name": "Elite Konnik"
+    },
+    "1228": {
+      "cost": {
+        "food": 60,
+        "gold": 40
+      },
+      "name": "Keshik"
+    },
+    "1230": {
+      "cost": {
+        "food": 60,
+        "gold": 40
+      },
+      "name": "Elite Keshik"
+    },
+    "1231": {
+      "cost": {
+        "gold": 35,
+        "wood": 60
+      },
+      "name": "Kipchak"
+    },
+    "1233": {
+      "cost": {
+        "gold": 35,
+        "wood": 60
+      },
+      "name": "Elite Kipchak"
+    },
+    "1234": {
+      "cost": {
+        "food": 70,
+        "gold": 50
+      },
+      "name": "Leitis"
+    },
+    "1236": {
+      "cost": {
+        "food": 70,
+        "gold": 50
+      },
+      "name": "Elite Leitis"
+    },
+    "125": {
+      "cost": {
+        "food": 0,
+        "gold": 100
+      },
+      "name": "Monk"
+    },
+    "1251": {
+      "cost": {
+        "stone": 350
+      },
+      "name": "Krepost"
+    },
+    "1254": {
+      "cost": {
+        "food": 60,
+        "gold": 70
+      },
+      "name": "Konnik"
+    },
+    "1255": {
+      "cost": {
+        "food": 60,
+        "gold": 70
+      },
+      "name": "Elite Konnik"
+    },
+    "1258": {
+      "cost": {
+        "gold": 75,
+        "wood": 160
+      },
+      "name": "Battering Ram"
+    },
+    "1260": {
+      "cost": {},
+      "name": "Elite Kipchak"
+    },
+    "1263": {
+      "cost": {
+        "food": 75,
+        "gold": 30
+      },
+      "name": "Flaming Camel"
+    },
+    "128": {
+      "cost": {
+        "gold": 50,
+        "wood": 100
+      },
+      "name": "Trade Cart (Empty)"
+    },
+    "13": {
+      "cost": {
+        "wood": 75
+      },
+      "name": "Fishing Ship"
+    },
+    "1302": {
+      "cost": {
+        "gold": 45,
+        "wood": 75
+      },
+      "name": "Dragon Ship"
+    },
+    "1370": {
+      "cost": {
+        "food": 70,
+        "gold": 40
+      },
+      "name": "Steppe Lancer"
+    },
+    "1372": {
+      "cost": {
+        "food": 70,
+        "gold": 40
+      },
+      "name": "Elite Steppe Lancer"
+    },
+    "155": {
+      "cost": {
+        "stone": 5
+      },
+      "name": "Fortified Wall"
+    },
+    "1570": {
+      "cost": {
+        "food": 60,
+        "gold": 75
+      },
+      "name": "Xolotl Warrior"
+    },
+    "1655": {
+      "cost": {
+        "food": 55,
+        "gold": 55
+      },
+      "name": "Coustillier"
+    },
+    "1657": {
+      "cost": {
+        "food": 55,
+        "gold": 55
+      },
+      "name": "Elite Coustillier"
+    },
+    "1658": {
+      "cost": {
+        "food": 55,
+        "gold": 25
+      },
+      "name": "Serjeant"
+    },
+    "1659": {
+      "cost": {
+        "food": 55,
+        "gold": 25
+      },
+      "name": "Elite Serjeant"
+    },
+    "1660": {
+      "cost": {
+        "food": 55,
+        "gold": 25
+      },
+      "name": "Serjeant"
+    },
+    "1661": {
+      "cost": {
+        "food": 55,
+        "gold": 25
+      },
+      "name": "Elite Serjeant"
+    },
+    "1665": {
+      "cost": {
+        "stone": 175,
+        "wood": 50
+      },
+      "name": "Donjon"
+    },
+    "1699": {
+      "cost": {
+        "food": 35,
+        "gold": 25
+      },
+      "name": "Flemish Militia"
+    },
+    "17": {
+      "cost": {
+        "gold": 50,
+        "wood": 100
+      },
+      "name": "Trade Cog"
+    },
+    "1701": {
+      "cost": {
+        "food": 55,
+        "gold": 20
+      },
+      "name": "Obuch"
+    },
+    "1703": {
+      "cost": {
+        "food": 55,
+        "gold": 20
+      },
+      "name": "Elite Obuch"
+    },
+    "1704": {
+      "cost": {
+        "gold": 80,
+        "wood": 110
+      },
+      "name": "Hussite Wagon"
+    },
+    "1706": {
+      "cost": {
+        "gold": 80,
+        "wood": 110
+      },
+      "name": "Elite Hussite Wagon"
+    },
+    "1707": {
+      "cost": {
+        "food": 80
+      },
+      "name": "Winged Hussar"
+    },
+    "1709": {
+      "cost": {
+        "gold": 225,
+        "wood": 225
+      },
+      "name": "Houfnice"
+    },
+    "1734": {
+      "cost": {
+        "wood": 100
+      },
+      "name": "Folwark"
+    },
+    "1735": {
+      "cost": {
+        "food": 65,
+        "gold": 20
+      },
+      "name": "Urumi Swordsman"
+    },
+    "1737": {
+      "cost": {
+        "food": 65,
+        "gold": 20
+      },
+      "name": "Elite Urumi Swordsman"
+    },
+    "1741": {
+      "cost": {
+        "food": 65,
+        "gold": 30
+      },
+      "name": "Chakram Thrower"
+    },
+    "1743": {
+      "cost": {
+        "food": 65,
+        "gold": 30
+      },
+      "name": "Elite Chakram Thrower"
+    },
+    "1744": {
+      "cost": {
+        "food": 120,
+        "gold": 95
+      },
+      "name": "Armored Elephant"
+    },
+    "1746": {
+      "cost": {
+        "food": 120,
+        "gold": 95
+      },
+      "name": "Siege Elephant"
+    },
+    "1747": {
+      "cost": {
+        "food": 30,
+        "gold": 45
+      },
+      "name": "Ghulam"
+    },
+    "1749": {
+      "cost": {
+        "food": 30,
+        "gold": 45
+      },
+      "name": "Elite Ghulam"
+    },
+    "1750": {
+      "cost": {
+        "gold": 60,
+        "wood": 180
+      },
+      "name": "Thirisadai"
+    },
+    "1751": {
+      "cost": {
+        "food": 70,
+        "gold": 30
+      },
+      "name": "Shrivamsha Rider"
+    },
+    "1753": {
+      "cost": {
+        "food": 70,
+        "gold": 30
+      },
+      "name": "Elite Shrivamsha Rider"
+    },
+    "1754": {
+      "cost": {
+        "stone": 50,
+        "wood": 175
+      },
+      "name": "Caravanserai"
+    },
+    "1755": {
+      "cost": {
+        "food": 55,
+        "gold": 60
+      },
+      "name": "Camel Scout"
+    },
+    "1759": {
+      "cost": {
+        "gold": 60,
+        "wood": 60
+      },
+      "name": "Ratha (Ranged)"
+    },
+    "1761": {
+      "cost": {
+        "gold": 60,
+        "wood": 60
+      },
+      "name": "Elite Ratha (Ranged)"
+    },
+    "1786": {
+      "cost": {
+        "food": 35,
+        "wood": 25
+      },
+      "name": "Spearman"
+    },
+    "1787": {
+      "cost": {
+        "food": 35,
+        "wood": 25
+      },
+      "name": "Pikeman"
+    },
+    "1788": {
+      "cost": {
+        "food": 35,
+        "wood": 25
+      },
+      "name": "Halberdier"
+    },
+    "1790": {
+      "cost": {
+        "food": 75,
+        "gold": 85
+      },
+      "name": "Centurion"
+    },
+    "1792": {
+      "cost": {
+        "food": 75,
+        "gold": 85
+      },
+      "name": "Elite Centurion"
+    },
+    "1793": {
+      "cost": {
+        "food": 50,
+        "gold": 20
+      },
+      "name": "Legionary"
+    },
+    "1795": {
+      "cost": {
+        "gold": 150,
+        "wood": 175
+      },
+      "name": "Dromon"
+    },
+    "1800": {
+      "cost": {
+        "gold": 45,
+        "wood": 35
+      },
+      "name": "Composite Bowman"
+    },
+    "1802": {
+      "cost": {
+        "gold": 45,
+        "wood": 35
+      },
+      "name": "Elite Composite Bowman"
+    },
+    "1803": {
+      "cost": {
+        "food": 60,
+        "gold": 45
+      },
+      "name": "Monaspa"
+    },
+    "1805": {
+      "cost": {
+        "food": 60,
+        "gold": 45
+      },
+      "name": "Elite Monaspa"
+    },
+    "1806": {
+      "cost": {
+        "wood": 200
+      },
+      "name": "Fortified Church"
+    },
+    "1808": {
+      "cost": {
+        "food": 20,
+        "wood": 80
+      },
+      "name": "Mule Cart"
+    },
+    "1811": {
+      "cost": {
+        "food": 40,
+        "gold": 50
+      },
+      "name": "Warrior Priest"
+    },
+    "1813": {
+      "cost": {
+        "food": 60,
+        "gold": 75
+      },
+      "name": "Savar"
+    },
+    "185": {
+      "cost": {
+        "food": 50,
+        "wood": 25
+      },
+      "name": "Slinger"
+    },
+    "1889": {
+      "cost": {
+        "wood": 110
+      },
+      "name": "Pasture"
+    },
+    "1901": {
+      "cost": {
+        "gold": 45,
+        "wood": 45
+      },
+      "name": "Fire Lancer"
+    },
+    "1903": {
+      "cost": {
+        "gold": 45,
+        "wood": 45
+      },
+      "name": "Elite Fire Lancer"
+    },
+    "1904": {
+      "cost": {
+        "gold": 155,
+        "wood": 135
+      },
+      "name": "Rocket Cart"
+    },
+    "1907": {
+      "cost": {
+        "gold": 155,
+        "wood": 135
+      },
+      "name": "Heavy Rocket Cart"
+    },
+    "1908": {
+      "cost": {
+        "food": 80,
+        "gold": 55
+      },
+      "name": "Iron Pagoda"
+    },
+    "1910": {
+      "cost": {
+        "food": 80,
+        "gold": 55
+      },
+      "name": "Elite Iron Pagoda"
+    },
+    "1911": {
+      "cost": {
+        "food": 55,
+        "gold": 50
+      },
+      "name": "Grenadier"
+    },
+    "1920": {
+      "cost": {
+        "food": 40,
+        "gold": 40
+      },
+      "name": "Liao Dao"
+    },
+    "1922": {
+      "cost": {
+        "food": 40,
+        "gold": 40
+      },
+      "name": "Elite Liao Dao"
+    },
+    "1923": {
+      "cost": {
+        "food": 175,
+        "gold": 175
+      },
+      "name": "Mounted Trebuchet"
+    },
+    "1942": {
+      "cost": {
+        "gold": 210,
+        "wood": 175
+      },
+      "name": "Traction Trebuchet"
+    },
+    "1944": {
+      "cost": {
+        "food": 65,
+        "gold": 65
+      },
+      "name": "Hei Guang Cavalry"
+    },
+    "1946": {
+      "cost": {
+        "food": 65,
+        "gold": 65
+      },
+      "name": "Heavy Hei Guang Cavalry"
+    },
+    "1948": {
+      "cost": {
+        "gold": 225,
+        "wood": 250
+      },
+      "name": "Lou Chuan"
+    },
+    "1949": {
+      "cost": {
+        "food": 60,
+        "gold": 80
+      },
+      "name": "Tiger Cavalry"
+    },
+    "1951": {
+      "cost": {
+        "food": 60,
+        "gold": 80
+      },
+      "name": "Elite Tiger Cavalry"
+    },
+    "1952": {
+      "cost": {
+        "gold": 35,
+        "wood": 65
+      },
+      "name": "Xianbei Raider"
+    },
+    "1954": {
+      "cost": {
+        "food": 500,
+        "gold": 500
+      },
+      "name": "Cao Cao"
+    },
+    "1959": {
+      "cost": {
+        "food": 60,
+        "gold": 15
+      },
+      "name": "White Feather Guard"
+    },
+    "1961": {
+      "cost": {
+        "food": 60,
+        "gold": 15
+      },
+      "name": "Elite White Feather Guard"
+    },
+    "1962": {
+      "cost": {
+        "food": 75,
+        "gold": 90
+      },
+      "name": "War Chariot (Focus Fire)"
+    },
+    "1966": {
+      "cost": {
+        "food": 500,
+        "gold": 500
+      },
+      "name": "Liu Bei"
+    },
+    "1968": {
+      "cost": {
+        "gold": 45,
+        "wood": 45
+      },
+      "name": "Fire Archer"
+    },
+    "1970": {
+      "cost": {
+        "gold": 45,
+        "wood": 45
+      },
+      "name": "Elite Fire Archer"
+    },
+    "1974": {
+      "cost": {
+        "food": 45,
+        "gold": 50
+      },
+      "name": "Jian Swordsman"
+    },
+    "1978": {
+      "cost": {
+        "food": 500,
+        "gold": 500
+      },
+      "name": "Sun Jian"
+    },
+    "199": {
+      "cost": {
+        "wood": 100
+      },
+      "name": "Fish Trap"
+    },
+    "207": {
+      "cost": {
+        "food": 55,
+        "gold": 60
+      },
+      "name": "Imperial Camel Rider"
+    },
+    "209": {
+      "cost": {
+        "wood": 200
+      },
+      "name": "University"
+    },
+    "21": {
+      "cost": {
+        "gold": 30,
+        "wood": 90
+      },
+      "name": "War Galley"
+    },
+    "232": {
+      "cost": {
+        "food": 70,
+        "gold": 25
+      },
+      "name": "Woad Raider"
+    },
+    "234": {
+      "cost": {
+        "stone": 125,
+        "wood": 35
+      },
+      "name": "Guard Tower"
+    },
+    "235": {
+      "cost": {
+        "stone": 125,
+        "wood": 35
+      },
+      "name": "Keep"
+    },
+    "236": {
+      "cost": {
+        "gold": 100,
+        "stone": 125,
+        "wood": 0
+      },
+      "name": "Bombard Tower"
+    },
+    "239": {
+      "cost": {
+        "food": 170,
+        "gold": 85
+      },
+      "name": "War Elephant"
+    },
+    "24": {
+      "cost": {
+        "gold": 45,
+        "wood": 25
+      },
+      "name": "Crossbowman"
+    },
+    "25": {
+      "cost": {
+        "food": 85,
+        "gold": 30
+      },
+      "name": "Teutonic Knight"
+    },
+    "250": {
+      "cost": {
+        "gold": 50,
+        "wood": 100
+      },
+      "name": "Longship"
+    },
+    "2550": {
+      "cost": {
+        "food": 50,
+        "gold": 25
+      },
+      "name": "Champi Scout"
+    },
+    "2552": {
+      "cost": {
+        "food": 50,
+        "gold": 25
+      },
+      "name": "Champi Warrior"
+    },
+    "2554": {
+      "cost": {
+        "food": 50,
+        "gold": 25
+      },
+      "name": "Elite Champi Warrior"
+    },
+    "2556": {
+      "cost": {
+        "wood": 125
+      },
+      "name": "Settlement"
+    },
+    "2562": {
+      "cost": {
+        "gold": 60,
+        "wood": 50
+      },
+      "name": "Guecha Warrior"
+    },
+    "2564": {
+      "cost": {
+        "gold": 60,
+        "wood": 50
+      },
+      "name": "Elite Guecha Warrior"
+    },
+    "2566": {
+      "cost": {
+        "food": 65,
+        "gold": 40
+      },
+      "name": "Kona"
+    },
+    "2568": {
+      "cost": {
+        "food": 65,
+        "gold": 40
+      },
+      "name": "Elite Kona"
+    },
+    "2569": {
+      "cost": {
+        "gold": 55,
+        "wood": 50
+      },
+      "name": "Bolas Rider"
+    },
+    "2571": {
+      "cost": {
+        "gold": 55,
+        "wood": 50
+      },
+      "name": "Elite Bolas Rider"
+    },
+    "2579": {
+      "cost": {
+        "gold": 45,
+        "wood": 40
+      },
+      "name": "Blackwood Archer"
+    },
+    "2581": {
+      "cost": {
+        "gold": 45,
+        "wood": 40
+      },
+      "name": "Elite Blackwood Archer"
+    },
+    "2582": {
+      "cost": {
+        "food": 30,
+        "gold": 60
+      },
+      "name": "Ibirapema Warrior"
+    },
+    "2584": {
+      "cost": {
+        "food": 30,
+        "gold": 60
+      },
+      "name": "Elite Ibirapema Warrior"
+    },
+    "2586": {
+      "cost": {
+        "food": 70,
+        "gold": 45
+      },
+      "name": "Temple Guard"
+    },
+    "2587": {
+      "cost": {
+        "food": 70,
+        "gold": 45
+      },
+      "name": "Elite Temple Guard"
+    },
+    "2588": {
+      "cost": {
+        "food": 50,
+        "gold": 25
+      },
+      "name": "Champi Runner"
+    },
+    "2626": {
+      "cost": {
+        "gold": 35,
+        "wood": 75
+      },
+      "name": "Hulk"
+    },
+    "2627": {
+      "cost": {
+        "gold": 35,
+        "wood": 75
+      },
+      "name": "War Hulk"
+    },
+    "2628": {
+      "cost": {
+        "gold": 35,
+        "wood": 75
+      },
+      "name": "Carrack"
+    },
+    "2633": {
+      "cost": {
+        "gold": 100,
+        "wood": 225
+      },
+      "name": "Catapult Galleon"
+    },
+    "2700": {
+      "cost": {
+        "gold": 65,
+        "wood": 40
+      },
+      "name": "Mounted Crossbowman"
+    },
+    "2701": {
+      "cost": {
+        "gold": 65,
+        "wood": 40
+      },
+      "name": "Heavy Mounted Crossbowman"
+    },
+    "2703": {
+      "cost": {
+        "food": 65,
+        "gold": 45
+      },
+      "name": "Varangian Guard"
+    },
+    "2704": {
+      "cost": {
+        "food": 65,
+        "gold": 45
+      },
+      "name": "Elite Varangian Guard"
+    },
+    "2705": {
+      "cost": {
+        "gold": 35,
+        "wood": 80
+      },
+      "name": "Hearth Troop"
+    },
+    "2706": {
+      "cost": {
+        "gold": 35,
+        "wood": 80
+      },
+      "name": "Elite Hearth Troop"
+    },
+    "2708": {
+      "cost": {
+        "food": 75,
+        "gold": 55
+      },
+      "name": "Jarl"
+    },
+    "2709": {
+      "cost": {
+        "food": 75,
+        "gold": 55
+      },
+      "name": "Elite Jarl"
+    },
+    "2711": {
+      "cost": {
+        "food": 65,
+        "gold": 15
+      },
+      "name": "Jomsviking"
+    },
+    "2712": {
+      "cost": {
+        "food": 65,
+        "gold": 15
+      },
+      "name": "Elite Jomsviking"
+    },
+    "276": {
+      "cost": {
+        "gold": 1000,
+        "stone": 1000,
+        "wood": 1000
+      },
+      "name": "Wonder"
+    },
+    "279": {
+      "cost": {
+        "gold": 75,
+        "wood": 75
+      },
+      "name": "Scorpion"
+    },
+    "280": {
+      "cost": {
+        "gold": 135,
+        "wood": 160
+      },
+      "name": "Mangonel"
+    },
+    "281": {
+      "cost": {
+        "food": 55,
+        "gold": 25
+      },
+      "name": "Throwing Axeman"
+    },
+    "282": {
+      "cost": {
+        "food": 55,
+        "gold": 85
+      },
+      "name": "Mameluke"
+    },
+    "283": {
+      "cost": {
+        "food": 60,
+        "gold": 75
+      },
+      "name": "Cavalier"
+    },
+    "291": {
+      "cost": {
+        "food": 45,
+        "gold": 30
+      },
+      "name": "Samurai"
+    },
+    "329": {
+      "cost": {
+        "food": 55,
+        "gold": 60
+      },
+      "name": "Camel Rider"
+    },
+    "330": {
+      "cost": {
+        "food": 55,
+        "gold": 60
+      },
+      "name": "Heavy Camel Rider"
+    },
+    "331": {
+      "cost": {
+        "gold": 200,
+        "wood": 200
+      },
+      "name": "Trebuchet (Packed)"
+    },
+    "358": {
+      "cost": {
+        "food": 35,
+        "wood": 25
+      },
+      "name": "Pikeman"
+    },
+    "359": {
+      "cost": {
+        "food": 35,
+        "wood": 25
+      },
+      "name": "Halberdier"
+    },
+    "36": {
+      "cost": {
+        "gold": 225,
+        "wood": 225
+      },
+      "name": "Bombard Cannon"
+    },
+    "38": {
+      "cost": {
+        "food": 60,
+        "gold": 75
+      },
+      "name": "Knight"
+    },
+    "39": {
+      "cost": {
+        "gold": 60,
+        "wood": 40
+      },
+      "name": "Cavalry Archer"
+    },
+    "4": {
+      "cost": {
+        "gold": 45,
+        "wood": 25
+      },
+      "name": "Archer"
+    },
+    "40": {
+      "cost": {
+        "food": 70,
+        "gold": 75
+      },
+      "name": "Cataphract"
+    },
+    "41": {
+      "cost": {
+        "food": 75,
+        "gold": 35
+      },
+      "name": "Huskarl"
+    },
+    "420": {
+      "cost": {
+        "gold": 150,
+        "wood": 200
+      },
+      "name": "Cannon Galleon"
+    },
+    "422": {
+      "cost": {
+        "gold": 75,
+        "wood": 160
+      },
+      "name": "Capped Ram"
+    },
+    "440": {
+      "cost": {
+        "food": 65,
+        "gold": 20
+      },
+      "name": "Petard"
+    },
+    "441": {
+      "cost": {
+        "food": 80
+      },
+      "name": "Hussar"
+    },
+    "442": {
+      "cost": {
+        "gold": 30,
+        "wood": 90
+      },
+      "name": "Galleon"
+    },
+    "448": {
+      "cost": {
+        "food": 80
+      },
+      "name": "Scout Cavalry"
+    },
+    "45": {
+      "cost": {
+        "wood": 150
+      },
+      "name": "Dock"
+    },
+    "46": {
+      "cost": {
+        "food": 60,
+        "gold": 55
+      },
+      "name": "Janissary"
+    },
+    "473": {
+      "cost": {
+        "food": 50,
+        "gold": 20
+      },
+      "name": "Two-Handed Swordsman"
+    },
+    "474": {
+      "cost": {
+        "gold": 60,
+        "wood": 40
+      },
+      "name": "Heavy Cavalry Archer"
+    },
+    "487": {
+      "cost": {
+        "stone": 30
+      },
+      "name": "Gate"
+    },
+    "49": {
+      "cost": {
+        "wood": 200
+      },
+      "name": "Siege Workshop"
+    },
+    "492": {
+      "cost": {
+        "gold": 45,
+        "wood": 25
+      },
+      "name": "Arbalester"
+    },
+    "5": {
+      "cost": {
+        "food": 45,
+        "gold": 50
+      },
+      "name": "Hand Cannoneer"
+    },
+    "50": {
+      "cost": {
+        "wood": 60
+      },
+      "name": "Farm"
+    },
+    "527": {
+      "cost": {
+        "gold": 80,
+        "wood": 45
+      },
+      "name": "Demolition Ship"
+    },
+    "528": {
+      "cost": {
+        "gold": 80,
+        "wood": 45
+      },
+      "name": "Heavy Demolition Ship"
+    },
+    "529": {
+      "cost": {
+        "gold": 45,
+        "wood": 75
+      },
+      "name": "Fire Ship"
+    },
+    "530": {
+      "cost": {
+        "gold": 40,
+        "wood": 35
+      },
+      "name": "Elite Longbowman"
+    },
+    "531": {
+      "cost": {
+        "food": 55,
+        "gold": 25
+      },
+      "name": "Elite Throwing Axeman"
+    },
+    "532": {
+      "cost": {
+        "gold": 45,
+        "wood": 75
+      },
+      "name": "Fast Fire Ship"
+    },
+    "533": {
+      "cost": {
+        "gold": 50,
+        "wood": 100
+      },
+      "name": "Elite Longship"
+    },
+    "534": {
+      "cost": {
+        "food": 70,
+        "gold": 25
+      },
+      "name": "Elite Woad Raider"
+    },
+    "539": {
+      "cost": {
+        "gold": 30,
+        "wood": 90
+      },
+      "name": "Galley"
+    },
+    "542": {
+      "cost": {
+        "gold": 75,
+        "wood": 75
+      },
+      "name": "Heavy Scorpion"
+    },
+    "545": {
+      "cost": {
+        "wood": 125
+      },
+      "name": "Transport Ship"
+    },
+    "546": {
+      "cost": {
+        "food": 80
+      },
+      "name": "Light Cavalry"
+    },
+    "548": {
+      "cost": {
+        "gold": 75,
+        "wood": 160
+      },
+      "name": "Siege Ram"
+    },
+    "550": {
+      "cost": {
+        "gold": 135,
+        "wood": 160
+      },
+      "name": "Onager"
+    },
+    "553": {
+      "cost": {
+        "food": 70,
+        "gold": 75
+      },
+      "name": "Elite Cataphract"
+    },
+    "554": {
+      "cost": {
+        "food": 85,
+        "gold": 30
+      },
+      "name": "Elite Teutonic Knight"
+    },
+    "555": {
+      "cost": {
+        "food": 75,
+        "gold": 35
+      },
+      "name": "Elite Huskarl"
+    },
+    "556": {
+      "cost": {
+        "food": 55,
+        "gold": 85
+      },
+      "name": "Elite Mameluke"
+    },
+    "557": {
+      "cost": {
+        "food": 60,
+        "gold": 55
+      },
+      "name": "Elite Janissary"
+    },
+    "558": {
+      "cost": {
+        "food": 170,
+        "gold": 85
+      },
+      "name": "Elite War Elephant"
+    },
+    "559": {
+      "cost": {
+        "gold": 35,
+        "wood": 40
+      },
+      "name": "Elite Chu Ko Nu"
+    },
+    "560": {
+      "cost": {
+        "food": 45,
+        "gold": 30
+      },
+      "name": "Elite Samurai"
+    },
+    "561": {
+      "cost": {
+        "gold": 65,
+        "wood": 55
+      },
+      "name": "Elite Mangudai"
+    },
+    "562": {
+      "cost": {
+        "wood": 100
+      },
+      "name": "Lumber Camp"
+    },
+    "567": {
+      "cost": {
+        "food": 50,
+        "gold": 20
+      },
+      "name": "Champion"
+    },
+    "569": {
+      "cost": {
+        "food": 60,
+        "gold": 75
+      },
+      "name": "Paladin"
+    },
+    "584": {
+      "cost": {
+        "wood": 100
+      },
+      "name": "Mining Camp"
+    },
+    "588": {
+      "cost": {
+        "gold": 135,
+        "wood": 160
+      },
+      "name": "Siege Onager"
+    },
+    "598": {
+      "cost": {
+        "stone": 5,
+        "wood": 25
+      },
+      "name": "Outpost"
+    },
+    "6": {
+      "cost": {
+        "food": 25,
+        "wood": 35
+      },
+      "name": "Elite Skirmisher"
+    },
+    "621": {
+      "cost": {
+        "stone": 100,
+        "wood": 275
+      },
+      "name": "Town Center"
+    },
+    "68": {
+      "cost": {
+        "wood": 100
+      },
+      "name": "Mill"
+    },
+    "691": {
+      "cost": {
+        "gold": 150,
+        "wood": 200
+      },
+      "name": "Elite Cannon Galleon"
+    },
+    "692": {
+      "cost": {
+        "food": 65,
+        "gold": 20
+      },
+      "name": "Berserk"
+    },
+    "694": {
+      "cost": {
+        "food": 65,
+        "gold": 20
+      },
+      "name": "Elite Berserk"
+    },
+    "7": {
+      "cost": {
+        "food": 25,
+        "wood": 35
+      },
+      "name": "Skirmisher"
+    },
+    "70": {
+      "cost": {
+        "wood": 25
+      },
+      "name": "House"
+    },
+    "72": {
+      "cost": {
+        "wood": 3
+      },
+      "name": "Palisade Wall"
+    },
+    "725": {
+      "cost": {
+        "food": 60,
+        "gold": 30
+      },
+      "name": "Jaguar Warrior"
+    },
+    "726": {
+      "cost": {
+        "food": 60,
+        "gold": 30
+      },
+      "name": "Elite Jaguar Warrior"
+    },
+    "73": {
+      "cost": {
+        "gold": 35,
+        "wood": 40
+      },
+      "name": "Chu Ko Nu"
+    },
+    "74": {
+      "cost": {
+        "food": 50,
+        "gold": 20
+      },
+      "name": "Militia"
+    },
+    "75": {
+      "cost": {
+        "food": 50,
+        "gold": 20
+      },
+      "name": "Man-at-Arms"
+    },
+    "751": {
+      "cost": {
+        "food": 20,
+        "gold": 50
+      },
+      "name": "Eagle Scout"
+    },
+    "752": {
+      "cost": {
+        "food": 20,
+        "gold": 50
+      },
+      "name": "Elite Eagle Warrior"
+    },
+    "753": {
+      "cost": {
+        "food": 20,
+        "gold": 50
+      },
+      "name": "Eagle Warrior"
+    },
+    "755": {
+      "cost": {
+        "food": 60,
+        "gold": 60
+      },
+      "name": "Tarkan"
+    },
+    "757": {
+      "cost": {
+        "food": 60,
+        "gold": 60
+      },
+      "name": "Elite Tarkan"
+    },
+    "759": {
+      "cost": {
+        "food": 75,
+        "gold": 35
+      },
+      "name": "Huskarl"
+    },
+    "761": {
+      "cost": {
+        "food": 75,
+        "gold": 35
+      },
+      "name": "Elite Huskarl"
+    },
+    "763": {
+      "cost": {
+        "gold": 55,
+        "wood": 55
+      },
+      "name": "Plumed Archer"
+    },
+    "765": {
+      "cost": {
+        "gold": 55,
+        "wood": 55
+      },
+      "name": "Elite Plumed Archer"
+    },
+    "77": {
+      "cost": {
+        "food": 50,
+        "gold": 20
+      },
+      "name": "Long Swordsman"
+    },
+    "771": {
+      "cost": {
+        "food": 75,
+        "gold": 60
+      },
+      "name": "Conquistador"
+    },
+    "773": {
+      "cost": {
+        "food": 75,
+        "gold": 60
+      },
+      "name": "Elite Conquistador"
+    },
+    "775": {
+      "cost": {
+        "food": 30,
+        "gold": 100
+      },
+      "name": "Missionary"
+    },
+    "79": {
+      "cost": {
+        "stone": 125,
+        "wood": 35
+      },
+      "name": "Watch Tower"
+    },
+    "792": {
+      "cost": {
+        "wood": 30
+      },
+      "name": "Palisade Gate"
+    },
+    "8": {
+      "cost": {
+        "gold": 40,
+        "wood": 35
+      },
+      "name": "Longbowman"
+    },
+    "82": {
+      "cost": {
+        "stone": 650,
+        "wood": 0
+      },
+      "name": "Castle"
+    },
+    "827": {
+      "cost": {
+        "gold": 60,
+        "wood": 200
+      },
+      "name": "War Wagon"
+    },
+    "829": {
+      "cost": {
+        "gold": 60,
+        "wood": 200
+      },
+      "name": "Elite War Wagon"
+    },
+    "83": {
+      "cost": {
+        "food": 50
+      },
+      "name": "Villager (Male)"
+    },
+    "831": {
+      "cost": {
+        "gold": 130,
+        "wood": 190
+      },
+      "name": "Turtle Ship"
+    },
+    "832": {
+      "cost": {
+        "gold": 130,
+        "wood": 190
+      },
+      "name": "Elite Turtle Ship"
+    },
+    "84": {
+      "cost": {
+        "wood": 175
+      },
+      "name": "Market"
+    },
+    "866": {
+      "cost": {
+        "gold": 40,
+        "wood": 45
+      },
+      "name": "Genoese Crossbowman"
+    },
+    "868": {
+      "cost": {
+        "gold": 40,
+        "wood": 45
+      },
+      "name": "Elite Genoese Crossbowman"
+    },
+    "869": {
+      "cost": {
+        "food": 35,
+        "gold": 45
+      },
+      "name": "Magyar Huszar"
+    },
+    "87": {
+      "cost": {
+        "wood": 175
+      },
+      "name": "Archery Range"
+    },
+    "871": {
+      "cost": {
+        "food": 35,
+        "gold": 45
+      },
+      "name": "Elite Magyar Huszar"
+    },
+    "873": {
+      "cost": {
+        "food": 70,
+        "gold": 80
+      },
+      "name": "Elephant Archer"
+    },
+    "875": {
+      "cost": {
+        "food": 70,
+        "gold": 80
+      },
+      "name": "Elite Elephant Archer"
+    },
+    "876": {
+      "cost": {
+        "food": 60,
+        "gold": 70
+      },
+      "name": "Boyar"
+    },
+    "878": {
+      "cost": {
+        "food": 60,
+        "gold": 70
+      },
+      "name": "Elite Boyar"
+    },
+    "879": {
+      "cost": {
+        "food": 70,
+        "gold": 30
+      },
+      "name": "Kamayuk"
+    },
+    "881": {
+      "cost": {
+        "food": 70,
+        "gold": 30
+      },
+      "name": "Elite Kamayuk"
+    },
+    "882": {
+      "cost": {
+        "food": 50,
+        "gold": 35
+      },
+      "name": "Condottiero"
+    },
+    "886": {
+      "cost": {
+        "food": 60,
+        "gold": 60
+      },
+      "name": "Tarkan"
+    },
+    "887": {
+      "cost": {
+        "food": 60,
+        "gold": 60
+      },
+      "name": "Elite Tarkan"
+    },
+    "93": {
+      "cost": {
+        "food": 35,
+        "wood": 25
+      },
+      "name": "Spearman"
+    }
+  }
+}
